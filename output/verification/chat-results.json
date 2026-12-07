@@ -1,0 +1,22 @@
+[
+  {
+    "width": 1440,
+    "focus": true,
+    "draftRetained": true,
+    "escape": true,
+    "focusTrap": true,
+    "noOverflow": true,
+    "noPostRequests": true,
+    "errors": []
+  },
+  {
+    "width": 375,
+    "focus": true,
+    "draftRetained": true,
+    "escape": true,
+    "focusTrap": true,
+    "noOverflow": true,
+    "noPostRequests": true,
+    "errors": []
+  }
+]

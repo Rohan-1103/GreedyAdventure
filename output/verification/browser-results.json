@@ -1,0 +1,74 @@
+[
+  {
+    "name": "source",
+    "width": 1440,
+    "metrics": {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "font": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "headingFont": "\"League Gothic\", \"League Gothic Fallback\", Oswald, \"Arial Narrow\", sans-serif",
+      "headingSize": "74.88px",
+      "brokenImages": [],
+      "links": 0
+    },
+    "errors": []
+  },
+  {
+    "name": "local",
+    "width": 1440,
+    "metrics": {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "font": "Inter, Arial, sans-serif",
+      "headingFont": "\"League Gothic\", \"Arial Narrow\", sans-serif",
+      "headingSize": "74.88px",
+      "brokenImages": [],
+      "links": 0,
+      "firstFocus": "Skip to content",
+      "destinationNavigation": true,
+      "video": {
+        "readyState": 4,
+        "currentTime": 1.5222,
+        "error": null,
+        "src": "https://greedyadventures.com/media/reels/thailand_tandem2.mp4"
+      }
+    },
+    "errors": []
+  },
+  {
+    "name": "source",
+    "width": 375,
+    "metrics": {
+      "width": 375,
+      "scrollWidth": 375,
+      "font": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "headingFont": "\"League Gothic\", \"League Gothic Fallback\", Oswald, \"Arial Narrow\", sans-serif",
+      "headingSize": "42px",
+      "brokenImages": [],
+      "links": 0
+    },
+    "errors": []
+  },
+  {
+    "name": "local",
+    "width": 375,
+    "metrics": {
+      "width": 375,
+      "scrollWidth": 375,
+      "font": "Inter, Arial, sans-serif",
+      "headingFont": "\"League Gothic\", \"Arial Narrow\", sans-serif",
+      "headingSize": "42px",
+      "brokenImages": [],
+      "links": 0,
+      "firstFocus": "Skip to content",
+      "destinationNavigation": true,
+      "video": {
+        "readyState": 4,
+        "currentTime": 1.5304,
+        "error": null,
+        "src": "https://greedyadventures.com/media/reels/thailand_tandem2.mp4"
+      }
+    },
+    "errors": []
+  }
+]

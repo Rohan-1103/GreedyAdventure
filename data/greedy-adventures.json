@@ -1,0 +1,1341 @@
+{
+  "schemaVersion": 1,
+  "sourceUrl": "https://greedyadventures.com/",
+  "verifiedAt": "2026-12-07",
+  "hero": {
+    "title": "Find your kind of adventure",
+    "subtitle": "Skydive around the world",
+    "imageUrl": "https://images.unsplash.com/photo-1659901992446-832c80b26354?auto=format&fit=crop&w=2800&q=80",
+    "alt": "A camera flyer and a tandem pair in freefall high above the horizon",
+    "originalImageUrl": "https://images.unsplash.com/photo-1659901992446-832c80b26354?auto=format&fit=crop&w=2800&q=80"
+  },
+  "logoUrl": "/images/logo.png",
+  "destinations": [
+    {
+      "id": "pattaya",
+      "name": "Pattaya",
+      "imageUrl": "/images/destinations-0.jpg",
+      "alt": "The carved wooden Sanctuary of Truth temple in Pattaya",
+      "altitudeDisplay": "13,000 ft",
+      "startingPriceDisplay": "฿9,500",
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya",
+      "verifiedAt": "2026-12-07",
+      "originalImageUrl": "https://images.unsplash.com/photo-1644902617098-45abe72a7445"
+    },
+    {
+      "id": "nepal",
+      "name": "Nepal",
+      "imageUrl": "/images/destinations-1.jpg",
+      "alt": "The snow-capped Machapuchare peak above Pokhara, Nepal",
+      "altitudeDisplay": "10,000 ft",
+      "startingPriceDisplay": "US$400",
+      "sourceUrl": "https://greedyadventures.com/destinations/nepal",
+      "verifiedAt": "2026-12-07",
+      "originalImageUrl": "https://images.unsplash.com/photo-1582466520428-6241f6cae6a9"
+    },
+    {
+      "id": "mount-abu",
+      "name": "Mount Abu",
+      "imageUrl": "/images/destinations-2.jpg",
+      "alt": "Nakki Lake and the hills of Mount Abu",
+      "altitudeDisplay": "10,000 ft",
+      "startingPriceDisplay": "₹29,999",
+      "sourceUrl": "https://greedyadventures.com/destinations/mount-abu",
+      "verifiedAt": "2026-12-07",
+      "originalImageUrl": "https://images.unsplash.com/photo-1630825828191-6f14ad0b84b8"
+    },
+    {
+      "id": "dubai",
+      "name": "Dubai",
+      "imageUrl": "/images/destinations-3.jpg",
+      "alt": "A tandem skydiver in freefall above Palm Jumeirah, Dubai",
+      "altitudeDisplay": "13,000 ft",
+      "startingPriceDisplay": "AED 2,199",
+      "sourceUrl": "https://greedyadventures.com/destinations/dubai",
+      "verifiedAt": "2026-12-07",
+      "originalImageUrl": "https://images.unsplash.com/photo-1640968272493-8bc83db2cf41"
+    },
+    {
+      "id": "indonesia",
+      "name": "Indonesia",
+      "imageUrl": "/images/destinations-4.jpg",
+      "alt": "A multi-tiered Balinese temple reflected in a calm lake in Bali, Indonesia",
+      "altitudeDisplay": null,
+      "startingPriceDisplay": null,
+      "sourceUrl": "https://greedyadventures.com/destinations/indonesia",
+      "verifiedAt": "2026-12-07",
+      "originalImageUrl": "https://images.unsplash.com/photo-1537996194471-e657df975ab4"
+    },
+    {
+      "id": "russia",
+      "name": "Russia",
+      "imageUrl": "/images/destinations-5.jpg",
+      "alt": "Saint Basil’s Cathedral in Moscow, Russia, lit up against the night sky",
+      "altitudeDisplay": null,
+      "startingPriceDisplay": null,
+      "sourceUrl": "https://greedyadventures.com/destinations/russia",
+      "verifiedAt": "2026-12-07",
+      "originalImageUrl": "https://images.unsplash.com/photo-1520106212299-d99c443e4568"
+    }
+  ],
+  "experiences": [
+    {
+      "id": "a-license-course-pattaya",
+      "destinationId": "pattaya",
+      "category": "course",
+      "title": "A License Course",
+      "duration": "16 days",
+      "priceDisplay": "฿155,800",
+      "imageUrl": "/images/experiences-0.jpg",
+      "alt": "A solo student skydiver in freefall above the Pattaya coastline",
+      "highlights": [
+        "25 Jumps",
+        "USPA A License"
+      ],
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/a-license-course-pattaya",
+      "verifiedAt": "2026-12-07",
+      "detailMetadata": "Pattaya , Thailand 16 days Moderate",
+      "originalImageUrl": "https://v2studio.greedyadventures.com/api/public/media/f69dea6e-c0f4-4201-b63f-7c5e9cd6809d",
+      "altitudeFt": null,
+      "freefallSeconds": null
+    },
+    {
+      "id": "aff-course-pattaya",
+      "destinationId": "pattaya",
+      "category": "course",
+      "title": "AFF Course",
+      "duration": "8 days",
+      "priceDisplay": "฿85,800",
+      "imageUrl": "/images/experiences-1.jpg",
+      "alt": "A student skydiver in freefall with two instructors above the Pattaya coastline",
+      "highlights": [
+        "7 Jumps",
+        "Equipment Included"
+      ],
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/aff-course-pattaya",
+      "verifiedAt": "2026-12-07",
+      "detailMetadata": "Pattaya , Thailand 8 days Easy",
+      "originalImageUrl": "https://v2studio.greedyadventures.com/api/public/media/d28150b3-a99f-48ba-986d-5d1def03691e",
+      "altitudeFt": null,
+      "freefallSeconds": null
+    },
+    {
+      "id": "palm-tandem-skydive-dubai",
+      "destinationId": "dubai",
+      "category": "tandem",
+      "title": "Palm Tandem Skydive",
+      "duration": "4 hours",
+      "priceDisplay": "AED 2,749",
+      "imageUrl": "/images/experiences-2.jpg",
+      "alt": "Arms out in freefall with Palm Jumeirah below",
+      "highlights": [
+        "Palm Dropzone, Dubai",
+        "Photos and edited video"
+      ],
+      "sourceUrl": "https://greedyadventures.com/destinations/dubai/palm-tandem-skydive-dubai",
+      "verifiedAt": "2026-12-07",
+      "detailMetadata": "Dubai , United Arab Emirates 4 hours",
+      "originalImageUrl": "https://v2studio.greedyadventures.com/api/public/media/c3792264-83ad-49ca-9124-ff64156dbbc6",
+      "altitudeFt": null,
+      "freefallSeconds": null
+    },
+    {
+      "id": "sea-view-tandem-skydive-pattaya",
+      "destinationId": "pattaya",
+      "category": "tandem",
+      "title": "Sea View Tandem Skydive – Pattaya",
+      "duration": "4-5 hours",
+      "priceDisplay": "฿9,500",
+      "imageUrl": "/images/experiences-3.jpg",
+      "alt": "",
+      "highlights": [
+        "13,000 ft",
+        "60s freefall"
+      ],
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/sea-view-tandem-skydive-pattaya",
+      "verifiedAt": "2026-12-07",
+      "detailMetadata": "Pattaya , Thailand 4-5 hours Easy",
+      "originalImageUrl": "https://v2studio.greedyadventures.com/api/public/media/712ce8e8-5a4a-49db-9dbb-bdcfa8193b9c",
+      "altitudeFt": 13000,
+      "freefallSeconds": 60
+    },
+    {
+      "id": "mount-abu-tandem-skydiving",
+      "destinationId": "mount-abu",
+      "category": "tandem",
+      "title": "Tandem Skydive — Mount Abu, Rajasthan",
+      "duration": "3–4 hours",
+      "priceDisplay": "₹35,400",
+      "imageUrl": "/images/experiences-4.jpg",
+      "alt": "Tandem freefall above Mount Abu",
+      "highlights": [
+        "Mount Abu / Abu Road",
+        "About 10,000 ft"
+      ],
+      "sourceUrl": "https://greedyadventures.com/destinations/mount-abu/mount-abu-tandem-skydiving",
+      "verifiedAt": "2026-12-07",
+      "detailMetadata": "Mount Abu , India 3–4 hours",
+      "originalImageUrl": "https://v2studio.greedyadventures.com/api/public/media/f6240ed8-204e-4df2-989d-34694b2378e6",
+      "altitudeFt": 10000,
+      "freefallSeconds": 30
+    },
+    {
+      "id": "tandem-skydive-pokhara-nepal",
+      "destinationId": "nepal",
+      "category": "tandem",
+      "title": "Tandem Skydive — Pokhara, Nepal",
+      "duration": "3 hours",
+      "priceDisplay": "$750",
+      "imageUrl": "/images/experiences-5.jpg",
+      "alt": "Tandem pair in freefall with snow-covered mountains behind them",
+      "highlights": [
+        "Annapurna and Phewa Lake",
+        "13,000 ft, as advertised"
+      ],
+      "sourceUrl": "https://greedyadventures.com/destinations/nepal/tandem-skydive-pokhara-nepal",
+      "verifiedAt": "2026-12-07",
+      "detailMetadata": "Nepal , Nepal 3 hours",
+      "originalImageUrl": "https://v2studio.greedyadventures.com/api/public/media/82db9a6f-c4ee-4dd8-b228-fb02614a97a7",
+      "altitudeFt": 13000,
+      "freefallSeconds": null
+    }
+  ],
+  "packages": [
+    {
+      "id": "tandem-skydive-pokhara-nepal-deluxe",
+      "experienceId": "tandem-skydive-pokhara-nepal",
+      "destinationId": "nepal",
+      "title": "Deluxe",
+      "priceDisplay": "$750",
+      "priceAmount": 750,
+      "currency": "USD",
+      "inclusions": [
+        "Tandem jump from 13,000 ft",
+        "Instructor handcam video",
+        "Hotel pickup and drop in Pokhara",
+        "Jump Certificate",
+        "Insurance"
+      ],
+      "description": "Instructor handcam coverage.",
+      "imageUrl": "https://v2studio.greedyadventures.com/api/public/media/82db9a6f-c4ee-4dd8-b228-fb02614a97a7",
+      "altitudeFt": 13000,
+      "freefallSeconds": null,
+      "sourceUrl": "https://greedyadventures.com/destinations/nepal/tandem-skydive-pokhara-nepal",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "tandem-skydive-pokhara-nepal-vip-most-booked",
+      "experienceId": "tandem-skydive-pokhara-nepal",
+      "destinationId": "nepal",
+      "title": "VIP Most booked",
+      "priceDisplay": "$900",
+      "priceAmount": 900,
+      "currency": "USD",
+      "inclusions": [
+        "Tandem jump from 13,000 ft",
+        "Instructor handcam video",
+        "Hotel pickup and drop in Pokhara",
+        "Jump Certificate",
+        "Insurance",
+        "One dedicated cameramen",
+        "Edited highlight reel with music"
+      ],
+      "description": "Handcam plus one dedicated camera flyer and an edited reel.",
+      "imageUrl": "https://v2studio.greedyadventures.com/api/public/media/82db9a6f-c4ee-4dd8-b228-fb02614a97a7",
+      "altitudeFt": 13000,
+      "freefallSeconds": null,
+      "sourceUrl": "https://greedyadventures.com/destinations/nepal/tandem-skydive-pokhara-nepal",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "tandem-skydive-pokhara-nepal-platinum",
+      "experienceId": "tandem-skydive-pokhara-nepal",
+      "destinationId": "nepal",
+      "title": "Platinum",
+      "priceDisplay": "$1,200",
+      "priceAmount": 1200,
+      "currency": "USD",
+      "inclusions": [
+        "Tandem jump from 13,000 ft",
+        "Instructor handcam video",
+        "Hotel pickup and drop in Pokhara",
+        "Jump Certificate",
+        "Insurance",
+        "Two dedicated cameramen",
+        "Edited highlight reel with music",
+        "First slot of the day",
+        "Multi angle and aerial footage"
+      ],
+      "description": "Handcam plus two camera flyers, edited footage and first-slot priority.",
+      "imageUrl": "https://v2studio.greedyadventures.com/api/public/media/82db9a6f-c4ee-4dd8-b228-fb02614a97a7",
+      "altitudeFt": 13000,
+      "freefallSeconds": null,
+      "sourceUrl": "https://greedyadventures.com/destinations/nepal/tandem-skydive-pokhara-nepal",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "a-license-course-pattaya-a-license-course",
+      "experienceId": "a-license-course-pattaya",
+      "destinationId": "pattaya",
+      "title": "A License Course",
+      "priceDisplay": "฿155,800",
+      "priceAmount": 155800,
+      "currency": "THB",
+      "inclusions": [
+        "Tandem jump",
+        "Ground School",
+        "Instructor-led training jumps",
+        "A License training progression",
+        "Student equipment rental"
+      ],
+      "description": "Full A License course option for students working toward licensed solo skydiving.",
+      "imageUrl": "https://v2studio.greedyadventures.com/api/public/media/f69dea6e-c0f4-4201-b63f-7c5e9cd6809d",
+      "altitudeFt": null,
+      "freefallSeconds": null,
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/a-license-course-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "aff-course-pattaya-aff-course",
+      "experienceId": "aff-course-pattaya",
+      "destinationId": "pattaya",
+      "title": "AFF Course",
+      "priceDisplay": "฿85,800",
+      "priceAmount": 85800,
+      "currency": "THB",
+      "inclusions": [
+        "Introductory tandem jump",
+        "On-site ground school",
+        "AFF levels 1–7",
+        "Instructor briefings and feedback",
+        "Student equipment rental",
+        "Radio-assisted landings"
+      ],
+      "description": "Accelerated freefall course option for beginner student skydivers.",
+      "imageUrl": "https://v2studio.greedyadventures.com/api/public/media/d28150b3-a99f-48ba-986d-5d1def03691e",
+      "altitudeFt": null,
+      "freefallSeconds": null,
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/aff-course-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "sea-view-tandem-skydive-pattaya-eco",
+      "experienceId": "sea-view-tandem-skydive-pattaya",
+      "destinationId": "pattaya",
+      "title": "ECO",
+      "priceDisplay": "฿9,500",
+      "priceAmount": 9500,
+      "currency": "THB",
+      "inclusions": [
+        "Tandem jump from 13,000 feet",
+        "Certificate",
+        "Insurance"
+      ],
+      "description": "The standard tandem skydive with an instructor over the Gulf of Thailand. No video.",
+      "imageUrl": "https://v2studio.greedyadventures.com/api/public/media/cab33f6e-b8d9-47d1-ab6e-1d90def38a76",
+      "altitudeFt": 13000,
+      "freefallSeconds": 60,
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/sea-view-tandem-skydive-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "sea-view-tandem-skydive-pattaya-deluxe",
+      "experienceId": "sea-view-tandem-skydive-pattaya",
+      "destinationId": "pattaya",
+      "title": "Deluxe",
+      "priceDisplay": "฿12,500",
+      "priceAmount": 12500,
+      "currency": "THB",
+      "inclusions": [
+        "Tandem jump from 13,000 feet",
+        "Handycam video",
+        "Certificate",
+        "Insurance"
+      ],
+      "description": "The tandem skydive experience with handycam video coverage.",
+      "imageUrl": "https://v2studio.greedyadventures.com/api/public/media/e34a6429-8a73-49f6-8aac-ff7401831c6b",
+      "altitudeFt": 13000,
+      "freefallSeconds": 60,
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/sea-view-tandem-skydive-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "sea-view-tandem-skydive-pattaya-vip",
+      "experienceId": "sea-view-tandem-skydive-pattaya",
+      "destinationId": "pattaya",
+      "title": "VIP",
+      "priceDisplay": "฿14,000",
+      "priceAmount": 14000,
+      "currency": "THB",
+      "inclusions": [
+        "Tandem jump from 13,000 feet",
+        "Handycam video",
+        "Video from the cameraman",
+        "Photos and Edited Video",
+        "Personal cameraman",
+        "Certificate",
+        "Insurance"
+      ],
+      "description": "Tandem skydive from 13,000 ft with handycam and personal-cameraman coverage, photos and an edited video.",
+      "imageUrl": "https://v2studio.greedyadventures.com/api/public/media/28e0ebaa-f816-4ee7-90bf-96f3498dd94e",
+      "altitudeFt": 13000,
+      "freefallSeconds": 60,
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/sea-view-tandem-skydive-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "sea-view-tandem-skydive-pattaya-double-cameraman",
+      "experienceId": "sea-view-tandem-skydive-pattaya",
+      "destinationId": "pattaya",
+      "title": "Double Cameraman",
+      "priceDisplay": "฿20,000",
+      "priceAmount": 20000,
+      "currency": "THB",
+      "inclusions": [
+        "Tandem jump from 13,000 feet",
+        "Handycam video",
+        "Two personal cameramen",
+        "Video from both cameramen",
+        "Photos and Edited Video",
+        "Certificate",
+        "Insurance"
+      ],
+      "description": "Tandem skydive from 13,000 ft with two personal cameramen filming you from different angles, plus handycam video, photos and an edited video.",
+      "imageUrl": "https://v2studio.greedyadventures.com/api/public/media/f13db03d-ec31-4572-8d45-ad50803066ba",
+      "altitudeFt": 13000,
+      "freefallSeconds": 60,
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/sea-view-tandem-skydive-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "palm-tandem-skydive-dubai-photos-video",
+      "experienceId": "palm-tandem-skydive-dubai",
+      "destinationId": "dubai",
+      "title": "Photos & Video",
+      "priceDisplay": "AED 2,749",
+      "priceAmount": 2749,
+      "currency": "AED",
+      "inclusions": [
+        "Tandem instructor and equipment",
+        "Skydive photographs",
+        "3-minute edited video",
+        "Insurance"
+      ],
+      "description": "Tandem jump over the Palm with photos and video.",
+      "imageUrl": "https://v2studio.greedyadventures.com/api/public/media/c3792264-83ad-49ca-9124-ff64156dbbc6",
+      "altitudeFt": null,
+      "freefallSeconds": null,
+      "sourceUrl": "https://greedyadventures.com/destinations/dubai/palm-tandem-skydive-dubai",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "mount-abu-tandem-skydiving-handycam-video",
+      "experienceId": "mount-abu-tandem-skydiving",
+      "destinationId": "mount-abu",
+      "title": "Handycam Video",
+      "priceDisplay": "₹35,400",
+      "priceAmount": 35400,
+      "currency": "INR",
+      "inclusions": [
+        "Safety briefing and equipment",
+        "Tandem instructor",
+        "Freefall, parachute descent and landing",
+        "First-jump certificate",
+        "Handcam video recording"
+      ],
+      "description": "Tandem jump with instructor-recorded video.",
+      "imageUrl": "https://v2studio.greedyadventures.com/api/public/media/66363f87-afca-445c-8238-dd224c54743b",
+      "altitudeFt": 10000,
+      "freefallSeconds": 30,
+      "sourceUrl": "https://greedyadventures.com/destinations/mount-abu/mount-abu-tandem-skydiving",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "mount-abu-tandem-skydiving-outside-cameraman",
+      "experienceId": "mount-abu-tandem-skydiving",
+      "destinationId": "mount-abu",
+      "title": "Outside Cameraman",
+      "priceDisplay": "₹47,200",
+      "priceAmount": 47200,
+      "currency": "INR",
+      "inclusions": [
+        "Safety briefing and equipment",
+        "Tandem instructor",
+        "Freefall, parachute descent and landing",
+        "First-jump certificate",
+        "Outside cameraman coverage"
+      ],
+      "description": "Tandem jump filmed by a separate cameraman.",
+      "imageUrl": "https://v2studio.greedyadventures.com/api/public/media/ee64aebc-b9bf-4a40-9c2d-3842adfc2494",
+      "altitudeFt": 10000,
+      "freefallSeconds": 30,
+      "sourceUrl": "https://greedyadventures.com/destinations/mount-abu/mount-abu-tandem-skydiving",
+      "verifiedAt": "2026-12-07"
+    }
+  ],
+  "guides": [
+    {
+      "title": "Skydiving in Dubai: Ultimate Guide to Palm Dropzone",
+      "imageUrl": "/images/guides-0.webp",
+      "alt": "A smiling tandem pair in freefall, arms out, with Palm Jumeirah far below",
+      "sourceUrl": "https://greedyadventures.com/blog/skydiving-in-dubai-palm-dropzone",
+      "verifiedAt": "2026-12-07",
+      "originalImageUrl": "https://greedyadventures.com/_next/static/immutable/media/cover.16vlvnbo7w_8x.webp"
+    },
+    {
+      "title": "What is an AFF Course? Your Complete Guide to Learning Solo Skydiving",
+      "imageUrl": "/images/guides-1.webp",
+      "alt": "An AFF student in a green rig held by two instructors in freefall, high above fields under a blue sky",
+      "sourceUrl": "https://greedyadventures.com/blog/what-is-aff-course",
+      "verifiedAt": "2026-12-07",
+      "originalImageUrl": "https://greedyadventures.com/_next/static/immutable/media/cover.0f538zve0k5oz.webp"
+    },
+    {
+      "title": "Skydiving in Nepal: Complete Guide to Pokhara",
+      "imageUrl": "/images/guides-2.webp",
+      "alt": "A tandem pair in freefall with the snow-capped Annapurna range behind",
+      "sourceUrl": "https://greedyadventures.com/blog/skydiving-nepal-pokhara",
+      "verifiedAt": "2026-12-07",
+      "originalImageUrl": "https://greedyadventures.com/_next/static/immutable/media/cover.0ivocri9fbr-p.webp"
+    }
+  ],
+  "faqs": [
+    {
+      "experienceId": "tandem-skydive-pokhara-nepal",
+      "question": "Is prior experience necessary?",
+      "answer": "No. Your instructor manages the jump after a briefing of about twenty minutes.",
+      "sourceUrl": "https://greedyadventures.com/destinations/nepal/tandem-skydive-pokhara-nepal",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "tandem-skydive-pokhara-nepal",
+      "question": "What is the weight limit?",
+      "answer": "The operator states 95 kg including clothing. Contact it before booking if you are close to this limit.",
+      "sourceUrl": "https://greedyadventures.com/destinations/nepal/tandem-skydive-pokhara-nepal",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "tandem-skydive-pokhara-nepal",
+      "question": "Are hotel transfers included?",
+      "answer": "All packages include return transfers within Pokhara valley. Guests outside the valley meet at the dropzone.",
+      "sourceUrl": "https://greedyadventures.com/destinations/nepal/tandem-skydive-pokhara-nepal",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "tandem-skydive-pokhara-nepal",
+      "question": "How long does the outing take?",
+      "answer": "The outing takes 3 hours, including hotel transfers.",
+      "sourceUrl": "https://greedyadventures.com/destinations/nepal/tandem-skydive-pokhara-nepal",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "tandem-skydive-pokhara-nepal",
+      "question": "What should I wear?",
+      "answer": "Wear lace-up trainers, trousers and a light layer; leave loose valuables behind.",
+      "sourceUrl": "https://greedyadventures.com/destinations/nepal/tandem-skydive-pokhara-nepal",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "tandem-skydive-pokhara-nepal",
+      "question": "Can I wear glasses or contacts?",
+      "answer": "Yes. Goggles fit over glasses; contact lenses are also accepted.",
+      "sourceUrl": "https://greedyadventures.com/destinations/nepal/tandem-skydive-pokhara-nepal",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "tandem-skydive-pokhara-nepal",
+      "question": "May friends or family watch?",
+      "answer": "Yes. Let the operator know beforehand so it can consider transport space.",
+      "sourceUrl": "https://greedyadventures.com/destinations/nepal/tandem-skydive-pokhara-nepal",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "tandem-skydive-pokhara-nepal",
+      "question": "How do the filming tiers differ?",
+      "answer": "Deluxe uses handcam; VIP adds one camera flyer; Platinum adds a second and first-slot priority.",
+      "sourceUrl": "https://greedyadventures.com/destinations/nepal/tandem-skydive-pokhara-nepal",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "tandem-skydive-pokhara-nepal",
+      "question": "When is footage delivered?",
+      "answer": "Handcam files are supplied before departure. VIP and Platinum edited reels normally arrive by download in two to three days.",
+      "sourceUrl": "https://greedyadventures.com/destinations/nepal/tandem-skydive-pokhara-nepal",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "tandem-skydive-pokhara-nepal",
+      "question": "Can weather change the plan?",
+      "answer": "Yes. The chief instructor decides whether conditions permit jumping and the operator sends updates by WhatsApp.",
+      "sourceUrl": "https://greedyadventures.com/destinations/nepal/tandem-skydive-pokhara-nepal",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "a-license-course-pattaya",
+      "question": "Show details Hide details",
+      "answer": "Body position Emergency procedures Parachute control Aircraft exits Radio guidance",
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/a-license-course-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "a-license-course-pattaya",
+      "question": "Show details Hide details",
+      "answer": "Jump with instructors Prove stable body flight Altitude awareness Canopy practice Gradual independence",
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/a-license-course-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "a-license-course-pattaya",
+      "question": "Show details Hide details",
+      "answer": "Solo jumps Coach jumps Packing knowledge Canopy control Exams + sign-offs",
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/a-license-course-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "a-license-course-pattaya",
+      "question": "What is an A License?",
+      "answer": "The A License is a beginner skydiving certification covering the required training, jumps, safety checks and basic skills needed to progress in the sport.",
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/a-license-course-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "a-license-course-pattaya",
+      "question": "How long should I allow for training?",
+      "answer": "Plan around 16 days and allow extra time for weather and individual progression. Confirm your start date and availability before booking.",
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/a-license-course-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "a-license-course-pattaya",
+      "question": "Are repeat jumps and extra training included?",
+      "answer": "Repeat and extra jumps, extended training costs, optional tunnel flying and the costs of a longer stay are excluded.",
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/a-license-course-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "a-license-course-pattaya",
+      "question": "Does completing 25 jumps automatically earn the license?",
+      "answer": "No. You must also complete the required skills, exams and instructor sign-offs. Progression depends on meeting the required standards.",
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/a-license-course-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "aff-course-pattaya",
+      "question": "Show details Hide details",
+      "answer": "Body position Emergency procedures Parachute control Aircraft exits Radio guidance",
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/aff-course-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "aff-course-pattaya",
+      "question": "Show details Hide details",
+      "answer": "Stable exits and body flight Altitude awareness Canopy control Emergency basics Gradual independence",
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/aff-course-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "aff-course-pattaya",
+      "question": "Show details Hide details",
+      "answer": "Complete the required AFF levels Follow instructor briefings and student restrictions Plan further training toward the A License",
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/aff-course-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "aff-course-pattaya",
+      "question": "What is AFF?",
+      "answer": "AFF stands for Accelerated Freefall. The course introduces beginner students to ground training and instructor-led freefall progression through AFF levels 1–7.",
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/aff-course-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "aff-course-pattaya",
+      "question": "How long should I allow for the course?",
+      "answer": "Plan around 8 days and allow extra time for weather and individual progression. Confirm your reporting time and availability before travel.",
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/aff-course-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "aff-course-pattaya",
+      "question": "Does completing AFF give me an A License?",
+      "answer": "No. AFF is the initial student training path. Further jumps, skills, checks and instructor sign-offs are needed for the A License, and that full progression is not included in the AFF package.",
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/aff-course-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "aff-course-pattaya",
+      "question": "Are repeat jumps and extra training included?",
+      "answer": "Repeat and extra jumps, USPA membership and license fees, optional tunnel flying and the costs of a longer stay are excluded.",
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/aff-course-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "sea-view-tandem-skydive-pattaya",
+      "question": "Where does the activity take place?",
+      "answer": "The experience takes place with Dropzone Thailand in the Pattaya / Rayong area of Thailand.",
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/sea-view-tandem-skydive-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "sea-view-tandem-skydive-pattaya",
+      "question": "Which package should I choose?",
+      "answer": "Choose ECO for the tandem jump and certificate, Deluxe to add handycam video, or VIP for handycam and personal-cameraman video, photos and an edited video.",
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/sea-view-tandem-skydive-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "sea-view-tandem-skydive-pattaya",
+      "question": "Is Bangkok pickup available?",
+      "answer": "Bangkok pickup can be requested. Dropzone Thailand will contact you to confirm the transfer arrangements and quote the additional cost.",
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/sea-view-tandem-skydive-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "palm-tandem-skydive-dubai",
+      "question": "Is tandem suitable for beginners?",
+      "answer": "Yes. You jump attached to an instructor who manages deployment and landing.",
+      "sourceUrl": "https://greedyadventures.com/destinations/dubai/palm-tandem-skydive-dubai",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "palm-tandem-skydive-dubai",
+      "question": "How long does the experience take?",
+      "answer": "The experience takes 4 hours. Your reservation time is check-in time; weather can extend the visit.",
+      "sourceUrl": "https://greedyadventures.com/destinations/dubai/palm-tandem-skydive-dubai",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "palm-tandem-skydive-dubai",
+      "question": "What weight and BMI limits apply?",
+      "answer": "Women: up to 90 kg and BMI 27.5. Men: up to 100 kg and BMI 30. Measurements include clothing and shoes.",
+      "sourceUrl": "https://greedyadventures.com/destinations/dubai/palm-tandem-skydive-dubai",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "palm-tandem-skydive-dubai",
+      "question": "What documents should I bring?",
+      "answer": "Bring government photo identification. The operator also requires medical clearance in specified circumstances; review its requirements before booking.",
+      "sourceUrl": "https://greedyadventures.com/destinations/dubai/palm-tandem-skydive-dubai",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "palm-tandem-skydive-dubai",
+      "question": "What should I wear?",
+      "answer": "Choose athletic clothing and lace-up sports shoes. Check the operator’s clothing restrictions before travelling.",
+      "sourceUrl": "https://greedyadventures.com/destinations/dubai/palm-tandem-skydive-dubai",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "palm-tandem-skydive-dubai",
+      "question": "Can I wear prescription eyewear?",
+      "answer": "Yes. Protective goggles accommodate glasses or contact lenses.",
+      "sourceUrl": "https://greedyadventures.com/destinations/dubai/palm-tandem-skydive-dubai",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "palm-tandem-skydive-dubai",
+      "question": "When will photos and video arrive?",
+      "answer": "The operator normally emails standard photos and video within 48 hours.",
+      "sourceUrl": "https://greedyadventures.com/destinations/dubai/palm-tandem-skydive-dubai",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "palm-tandem-skydive-dubai",
+      "question": "Can weather affect my jump?",
+      "answer": "Yes. Visibility, rain or wind can delay or stop operations; keep your itinerary flexible.",
+      "sourceUrl": "https://greedyadventures.com/destinations/dubai/palm-tandem-skydive-dubai",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "mount-abu-tandem-skydiving",
+      "question": "Do beginners need experience or training?",
+      "answer": "No experience is needed. An instructor guides the tandem jump after a briefing.",
+      "sourceUrl": "https://greedyadventures.com/destinations/mount-abu/mount-abu-tandem-skydiving",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "mount-abu-tandem-skydiving",
+      "question": "How high is the jump?",
+      "answer": "The advertised altitude is approximately 10,000 feet above ground.",
+      "sourceUrl": "https://greedyadventures.com/destinations/mount-abu/mount-abu-tandem-skydiving",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "mount-abu-tandem-skydiving",
+      "question": "How long does freefall last?",
+      "answer": "Expect roughly 30 seconds before the parachute descent.",
+      "sourceUrl": "https://greedyadventures.com/destinations/mount-abu/mount-abu-tandem-skydiving",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "mount-abu-tandem-skydiving",
+      "question": "How long does the experience take?",
+      "answer": "The experience takes 3–4 hours for briefing, the flight, jump and post-jump activities.",
+      "sourceUrl": "https://greedyadventures.com/destinations/mount-abu/mount-abu-tandem-skydiving",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "mount-abu-tandem-skydiving",
+      "question": "What weight limits and surcharges apply?",
+      "answer": "Maximum weight is 113 kg. Weight surcharges apply to participants in the 95–104 kg and 105–113 kg bands.",
+      "sourceUrl": "https://greedyadventures.com/destinations/mount-abu/mount-abu-tandem-skydiving",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "mount-abu-tandem-skydiving",
+      "question": "May I take a phone or camera?",
+      "answer": "Personal recording devices cannot accompany you on the jump; choose the package filming option.",
+      "sourceUrl": "https://greedyadventures.com/destinations/mount-abu/mount-abu-tandem-skydiving",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "mount-abu-tandem-skydiving",
+      "question": "Can family watch?",
+      "answer": "Yes. Accompanying guests can watch from the viewing area.",
+      "sourceUrl": "https://greedyadventures.com/destinations/mount-abu/mount-abu-tandem-skydiving",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "mount-abu-tandem-skydiving",
+      "question": "What is the minimum age?",
+      "answer": "The tandem page states 12+, with parental or guardian consent for ages 12–17.",
+      "sourceUrl": "https://greedyadventures.com/destinations/mount-abu/mount-abu-tandem-skydiving",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "mount-abu-tandem-skydiving",
+      "question": "What should I bring?",
+      "answer": "Bring government ID or a passport, booking confirmation and required waivers.",
+      "sourceUrl": "https://greedyadventures.com/destinations/mount-abu/mount-abu-tandem-skydiving",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "mount-abu-tandem-skydiving",
+      "question": "What should I wear?",
+      "answer": "Wear sports clothing and closed shoes; avoid loose accessories.",
+      "sourceUrl": "https://greedyadventures.com/destinations/mount-abu/mount-abu-tandem-skydiving",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "mount-abu-tandem-skydiving",
+      "question": "Is insurance supplied?",
+      "answer": "The operator does not provide skydiving insurance; check suitable cover independently.",
+      "sourceUrl": "https://greedyadventures.com/destinations/mount-abu/mount-abu-tandem-skydiving",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "mount-abu-tandem-skydiving",
+      "question": "What happens during bad weather?",
+      "answer": "The tandem page offers weather rescheduling without an additional jump charge.",
+      "sourceUrl": "https://greedyadventures.com/destinations/mount-abu/mount-abu-tandem-skydiving",
+      "verifiedAt": "2026-12-07"
+    }
+  ],
+  "policies": [
+    {
+      "title": "Greedy Adventures Privacy Policy",
+      "text": "Privacy Policy | Terms and Conditions | Cancellation Policy Greedy Adventures Privacy Policy Protecting your Personal Data matters to us. This privacy policy explains what Greedy Adventures collects when you use this website, create an Account, make a Booking or ask us to call you back; why we collect it; who else can see it; and the rights you have over it. The short version: we collect what you give us to arrange your Activity and to run your Account. We do not sell it, we do not share it for marketing. We use PostHog to understand website traffic and the booking journey. With your consent, it uses analytics cookies and records interactions with form inputs masked; private account and booking details are excluded. I . Terms The following terms are used on this page: “ Activity ” refers to the skydives, courses and other adventure experiences offered on this website. “ Operator ” means the dropzone, school or instructor that runs an Activity on the day. “ Booking ” means a request made on this website for an Activity on a date and start time, for the people named in it. “ Account ” means the customer account you create on this website with your email address or with Google. “ Personal Data ” means any information that identifies you, or could be used to identify you. II . Who Is Responsible and How to Contact Us Greedy Adventures is responsible for the Personal Data collected on this website. For anything about your data, whether a question, a correction or a deletion request, use Contact us on any page of this website. A real person reads it. III . Data We Collect and Why 1 . Using this website When you visit, the services that host this website keep standard server logs, including your IP address, the pages requested and the time, to deliver the pages and keep the website secure. Flags and some icons are loaded from the jsDelivr content network, which sees your IP address when it sends them. We do not use Google Analytics or advertising pixels. 2 . Your Account When you create an Account with your email address, we collect your name, your email address and a password, which is stored only in scrambled (hashed) form. We send an email to confirm your address. If you sign in with Google instead, Google sends us your name, email address and profile picture, and there is no password. Google knows that you signed in to this website. 3 . Making a Booking When you make a Booking we collect: your name and phone number, which are saved to your Account for next time; the date, start time, packages, add-ons and any discount code you choose; for each person coming, the details the Operator needs on the day, usually name, height and weight, and any medical information you declare; the answers to any questions the Activity asks, such as a pickup location. We use these to arrange your Activity, show it to you in My bookings, and tell you if anything about it changes. 4 . ID and passport photos Some Activities ask for a photo of each person's ID or passport. These files are stored privately: they are not published anywhere, and only you, our team and, where they need it, the Operator can see them. 5 . Call-back requests When you ask us to call you back we collect your name, phone number, email address, the Activity you are interested in and your question, and use them only to get back to you. 6 . Payments Nothing is paid on this website. We do not ask for and never store card details. 7 . Cookies This website sets the cookies that keep you signed in. We use PostHog to understand website traffic and the booking journey. With your consent, it uses analytics cookies and records interactions with form inputs masked; private account and booking details are excluded. If you block cookies you can still browse, but you will not be able to sign in or book. IV . Sharing Your Data 8 . Operators We pass to the Operator running your Activity only what they need to run it safely and to have you on the manifest. Medical information is given to that Operator and to nobody else. 9 . Service providers The services that host this website and our booking system, and the service that sends Account emails, process your data on our behalf and only to provide those services. We use PostHog to understand website traffic and the booking journey. With your consent, it uses analytics cookies and records interactions with form inputs masked; private account and booking details are excluded. That is the complete list. We do not sell your Personal Data or share it with anyone for their own marketing. V . How Long We Keep Your Data 10 . Retention Bookings and booking correspondence, including call-back requests, are kept for 24 months after the Activity, because questions about a jump, a certification or an insurance claim tend to arrive long after the day itself. Your Account is kept until you ask us to delete it. ID photos are deleted with the Booking they belong to. Medical declarations given to the Operator are kept by the Operator under their own retention rules. VI . Your Rights 11 . Access, correction and deletion You can ask us what Personal Data we hold about you, ask for it to be corrected, or ask for it and your Account to be deleted. Use Contact us and we will act on it within 30 days. Deletion is straightforward, with one exception: where we are required to keep a record for insurance or safety reasons, we will say so and tell you when it can be removed. 12 . Children Some Activities accept participants under 18 with a guardian. In those cases we deal with the guardian, and the details we collect about a minor are limited to what the Operator needs for safety on the day. 13 . Changes to this privacy policy The current version of this privacy policy is always available on this page. If it changes in a way that affects your Account, we will tell you. Last updated: November 2026",
+      "sourceUrl": "https://greedyadventures.com/privacy",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "title": "Greedy Adventures Terms and Conditions",
+      "text": "Privacy Policy | Terms and Conditions | Cancellation Policy Greedy Adventures Terms and Conditions These terms and conditions apply when you use this website, create an Account and make a Booking with Greedy Adventures. They are written in plain language; please read them before you book. I . Terms The following terms are used on this page: “ Activity ” refers to the skydives, courses and other adventure experiences offered on this website. “ Operator ” means the dropzone, school or instructor that runs an Activity on the day. “ Booking ” means a request made on this website for an Activity on a date and start time, for the people named in it. “ Account ” means the customer account you create on this website with your email address or with Google. “ Personal Data ” means any information that identifies you, or could be used to identify you. II . Who You Are Booking With 1 . Greedy Adventures and the Operator Greedy Adventures arranges Activities with the Operators who run them: the dropzones that fly the aircraft, the schools that train and certify, the instructors who fly the tandems. We are the Booking and the point of contact; the Activity itself is delivered by the Operator. The Operator's own safety rules, weight limits and medical requirements apply on the day, and they are final. Where we know them, they are written on the experience page. III . Bookings and Payment 2 . Making a Booking When you book on this website you send a Booking request for a date, a start time and the people coming. It is confirmed once we confirm it with the Operator, and you can see its status in My bookings. 3 . Payment Nothing is charged on this website and no card details are ever entered here. You pay as shown on your Booking, usually to the Operator directly on the day. Courses and trips with fixed dates may ask for a deposit to hold a place. If so, it is shown when you book and agreed in writing before anything is taken. 4 . Prices and discount codes Prices are shown in the currency they are quoted in, for example Thai baht for Thailand and Indian rupees for India, and are not converted. What you see is what the Operator charges. A discount code applies only to the Booking it was entered on. IV . Your Account 5 . Keeping your Account safe You need an Account to book, so we can show you your Bookings and reach you about them. Keep your sign-in details to yourself; anything booked from your Account is treated as booked by you. Give us accurate details for everyone on a Booking. You can ask us to close your Account at any time, as set out in our Privacy Policy. V . Taking Part 6 . Requirements You must be 18 or older to make a tandem skydive, and you must bring valid photo identification. Where an Activity accepts younger participants with a guardian present, the age limit is on the experience page. Tandem skydives carry a 100 kg weight limit. It is a limit of the harness and the canopy, not a judgement, and it cannot be waived. You must declare any heart condition, respiratory condition, recent surgery, pregnancy, or anything you take regular medication for. Nobody under the influence of alcohol or drugs will be permitted to take part. This is not negotiable and no refund is given in that situation. 7 . Safety and the Operator's discretion Every Activity depends on the weather and conditions. The instructor or pilot on the day has absolute discretion to delay, shorten or stop an Activity, and to decline a participant, on safety grounds. If that happens you are not being penalised, and our Cancellation Policy sets out exactly what you get back. 8 . Photos and video Photo and video packages are shot by the Operator. Where a package includes media, it is normally handed over the same day; if equipment fails and no usable footage exists, that portion of the price is refunded. We sometimes ask whether we can use a photograph of your jump on this website or on Instagram. We ask first, every time, and no is a complete answer with no effect on your Booking. VI . Cancellations What happens when the weather, you, we or the Operator change a Booking is set out in our Cancellation Policy, which forms part of these terms. VII . Complaints and Liability 9 . Complaints If something goes wrong, tell us through Contact us or Ask a question on your Booking, and we will take it up with the Operator on your behalf. 10 . Liability Adventure sports carry inherent risk that cannot be removed by any amount of training or equipment. You will be asked to sign the Operator's own waiver on the day, and you should read it. Nothing in these terms limits any right you have that cannot be limited by law. 11 . Changes to these terms If these terms change, the version in force for a Booking is the one published when you made it. Last updated: November 2026",
+      "sourceUrl": "https://greedyadventures.com/terms",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "title": "Greedy Adventures Cancellation Policy",
+      "text": "Privacy Policy | Terms and Conditions | Cancellation Policy Greedy Adventures Cancellation Policy Weather, changes of plan, and what happens to your money. This policy forms part of our Terms and Conditions. The short version: if the weather stops you jumping, you do not lose your money. If you cancel, what happens depends on how much notice you give. If you do not turn up, the slot is gone. I . Weather and Safety 1 . If the weather stops the Activity Activities run only in safe conditions, and the person on the ground decides what is safe. If your load or Activity is held for weather you can: wait for the next window the same day, at no cost; move to any other date, at no cost; or take a full refund of anything you have paid. There is no charge and no admin fee for a weather move. It is the most common reason an Activity does not run and it is nobody's fault. 2 . If the Activity is stopped part-way If an aircraft turns back or an Activity is stopped after you have started, the Operator will either re-run it when conditions allow or refund the part you did not receive. On a multi-jump or multi-day package, days already completed are not refunded; the days you did not get are. II . If You Cancel 3 . Single-day Activities For a tandem jump or another single-day Activity, cancel with more than 48 hours' notice and there is nothing to pay. Inside 48 hours the Operator may have committed an instructor and a seat to you, so a charge may apply; we will tell you what it is before you confirm anything. 4 . Courses Cancel more than 7 days before the start date and any deposit is refunded in full. Inside 7 days the deposit may be held against the instructor time already reserved. Once a course has started it is not refundable, because the instructor is committed for its whole length, but it can usually be paused and resumed within the same season. 5 . Multi-day trips and camps These have fixed departure dates, with flights and accommodation booked against them, so the terms are stricter. They are shown on each trip's page and they are the terms that apply. 6 . How to cancel Use Ask a question on the Booking in My bookings, or Contact us. A cancellation is effective when we acknowledge it, not when it is sent. 7 . If you do not turn up A no-show is treated as a same-day cancellation and the slot is not refunded. If something has genuinely gone wrong on the way, tell us as early as you can: we would much rather move you than lose you. III . If We or the Operator Cancel If we cancel for any reason other than weather or safety, such as a schedule change, an aircraft out of service or a course that does not fill, you choose between a full refund and an alternative date. Where the alternative costs more, we cover the difference. We will never quietly move you onto a different package. Any change is offered, not applied. IV . Refunds 8 . How refunds are paid Because payment is usually taken by the Operator on the day, most cancellations involve nothing to refund: there is simply nothing to pay. Where a deposit has been paid, it is returned by the same method it was sent, normally within 7 working days of the cancellation being confirmed. Any bank or transfer fee charged by your own bank is outside our control. 9 . Travel insurance We strongly recommend insurance that explicitly covers the Activity you are booking. Many standard travel policies exclude skydiving and freefall, and a policy that excludes the thing you came to do is not cover. This policy governs what we and the Operator refund. It cannot cover your flights, your accommodation or your time. Last updated: November 2026",
+      "sourceUrl": "https://greedyadventures.com/cancellations",
+      "verifiedAt": "2026-12-07"
+    }
+  ],
+  "media": [
+    {
+      "experienceId": "tandem-skydive-pokhara-nepal",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/ec03d4d9-6cd6-4ec1-adc2-87986082d1f8",
+      "poster": "https://v2studio.greedyadventures.com/api/public/media/82db9a6f-c4ee-4dd8-b228-fb02614a97a7",
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/nepal/tandem-skydive-pokhara-nepal",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "tandem-skydive-pokhara-nepal",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/a823e837-af58-4580-baac-6a8b6e018ea8",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/nepal/tandem-skydive-pokhara-nepal",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "tandem-skydive-pokhara-nepal",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/1ebab7a3-ee92-4ec9-a5ed-7e135bf18b94",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/nepal/tandem-skydive-pokhara-nepal",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "tandem-skydive-pokhara-nepal",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/64c9b662-f785-4ecf-a718-e4a39b25dc2c",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/nepal/tandem-skydive-pokhara-nepal",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "tandem-skydive-pokhara-nepal",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/fb08b0ca-d1a3-4edc-943d-95bc810c6111",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/nepal/tandem-skydive-pokhara-nepal",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "tandem-skydive-pokhara-nepal",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/7a57bc19-87ce-47c2-9402-21d8962290bb",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/nepal/tandem-skydive-pokhara-nepal",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "a-license-course-pattaya",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/412d92fa-a120-45e2-99b7-e557c7c43bd5",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/a-license-course-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "a-license-course-pattaya",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/e5ba4092-142e-42bb-9e51-8bd47338922c",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/a-license-course-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "a-license-course-pattaya",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/313e4f73-e111-40c4-94c4-782750664169",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/a-license-course-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "a-license-course-pattaya",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/045b390a-9409-4f70-9941-20be4441a32e",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/a-license-course-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "a-license-course-pattaya",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/df02e8ea-de7f-4fe0-a515-84b29b033738",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/a-license-course-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "a-license-course-pattaya",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/375f9391-3d65-48a6-9ef5-a635904de17e",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/a-license-course-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "a-license-course-pattaya",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/19bd38bc-15f4-4c8c-8737-9356648b00a1",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/a-license-course-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "a-license-course-pattaya",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/544aa821-44b4-4358-9806-5f9b51e0939e",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/a-license-course-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "a-license-course-pattaya",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/a46c7737-6b49-4fd5-acff-3de10ea5b0e5",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/a-license-course-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "a-license-course-pattaya",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/fe38bb6f-f2d0-49da-98f9-66aed16f81ee",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/a-license-course-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "aff-course-pattaya",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/487c4bb7-f4b6-403d-8816-0c595b640c3a",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/aff-course-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "aff-course-pattaya",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/24a48016-dd8d-4ee8-ae5f-1993ef4cf4e3",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/aff-course-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "aff-course-pattaya",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/0af04aab-32f9-4360-b566-27d0d5b5b0de",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/aff-course-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "sea-view-tandem-skydive-pattaya",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/bc2d1004-2e30-4ce5-9d79-617c5c7a876d",
+      "poster": "https://v2studio.greedyadventures.com/api/public/media/712ce8e8-5a4a-49db-9dbb-bdcfa8193b9c",
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/sea-view-tandem-skydive-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "sea-view-tandem-skydive-pattaya",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/8bede844-b2f3-476b-8512-2c3729d93998",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/sea-view-tandem-skydive-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "sea-view-tandem-skydive-pattaya",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/2ae1c277-39c4-4385-9100-833aaba5e634",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/sea-view-tandem-skydive-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "sea-view-tandem-skydive-pattaya",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/f69763b6-aa75-43cc-9c02-4468d8725339",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/sea-view-tandem-skydive-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "sea-view-tandem-skydive-pattaya",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/95878312-2ca1-4dca-8b31-7bdddd5b00f6",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/pattaya/sea-view-tandem-skydive-pattaya",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "palm-tandem-skydive-dubai",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/df80daee-c5a9-4173-999a-26a1e28832a9",
+      "poster": "https://v2studio.greedyadventures.com/api/public/media/c3792264-83ad-49ca-9124-ff64156dbbc6",
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/dubai/palm-tandem-skydive-dubai",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "palm-tandem-skydive-dubai",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/39a5d0c7-2585-49cb-8162-839c2ce467b3",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/dubai/palm-tandem-skydive-dubai",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "palm-tandem-skydive-dubai",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/af024180-73a9-498e-a7cd-faf81aea700e",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/dubai/palm-tandem-skydive-dubai",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "palm-tandem-skydive-dubai",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/cbfb70d3-d431-4dd9-aa3d-712103e8e5c3",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/dubai/palm-tandem-skydive-dubai",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "palm-tandem-skydive-dubai",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/fc63981a-7d3c-406a-8b84-75667b6ac387",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/dubai/palm-tandem-skydive-dubai",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "palm-tandem-skydive-dubai",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/4faeba80-d668-4d05-a5e4-2748451411f0",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/dubai/palm-tandem-skydive-dubai",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "mount-abu-tandem-skydiving",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/8063b369-fa80-4da0-9544-f21646e21139",
+      "poster": "https://v2studio.greedyadventures.com/api/public/media/f6240ed8-204e-4df2-989d-34694b2378e6",
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/mount-abu/mount-abu-tandem-skydiving",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "mount-abu-tandem-skydiving",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/60d038b3-b493-4bc5-9d19-ce84af92f606",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/mount-abu/mount-abu-tandem-skydiving",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "mount-abu-tandem-skydiving",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/3f363e9f-d09a-42f3-8ef8-b7bf80ff4bd9",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/mount-abu/mount-abu-tandem-skydiving",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "mount-abu-tandem-skydiving",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/b6d332a5-d6ef-417e-a8d5-a244bd1d7d6f",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/mount-abu/mount-abu-tandem-skydiving",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "mount-abu-tandem-skydiving",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/1e92730f-30c2-4fb3-a044-2c7464573fb2",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/mount-abu/mount-abu-tandem-skydiving",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "experienceId": "mount-abu-tandem-skydiving",
+      "type": "video",
+      "url": "https://v2studio.greedyadventures.com/api/public/media/9161b886-c32a-4a37-b53a-de4208757d29",
+      "poster": null,
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/destinations/mount-abu/mount-abu-tandem-skydiving",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "type": "video",
+      "url": "https://greedyadventures.com/media/reels/thailand_tandem2.mp4",
+      "poster": "https://greedyadventures.com/media/reels/thailand_tandem2.jpg",
+      "title": "Tandem jump",
+      "caption": "Out the door at 13,000 ft and straight into the clouds.",
+      "country": "Thailand",
+      "playbackVerified": true,
+      "sourceUrl": "https://greedyadventures.com/",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "type": "video",
+      "url": "https://greedyadventures.com/media/reels/india_tandem2.mp4",
+      "poster": "https://greedyadventures.com/media/reels/india_tandem2.jpg",
+      "title": "Tandem jump",
+      "caption": "Nervous on the ground, high-fives after.",
+      "country": "India",
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "type": "video",
+      "url": "https://greedyadventures.com/media/reels/thailand_student_1.mp4",
+      "poster": "https://greedyadventures.com/media/reels/thailand_student_1.jpg",
+      "title": "A License course",
+      "caption": "First freefall, an instructor holding on.",
+      "country": "Thailand",
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "type": "video",
+      "url": "https://greedyadventures.com/media/reels/russia_windtunnel.mp4",
+      "poster": "https://greedyadventures.com/media/reels/russia_windtunnel.jpg",
+      "title": "Wind tunnel",
+      "caption": "Head-down flying indoors, no plane needed.",
+      "country": "Russia",
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "type": "video",
+      "url": "https://greedyadventures.com/media/reels/thailand3.mp4",
+      "poster": "https://greedyadventures.com/media/reels/thailand3.jpg",
+      "title": "Tandem jump",
+      "caption": "Pulling faces in the plane, all smiles under canopy.",
+      "country": "Thailand",
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "type": "video",
+      "url": "https://greedyadventures.com/media/reels/india_tandem.mp4",
+      "poster": "https://greedyadventures.com/media/reels/india_tandem.jpg",
+      "title": "Tandem jump",
+      "caption": "A first jump with friends and a soft landing.",
+      "country": "India",
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "type": "video",
+      "url": "https://greedyadventures.com/media/reels/russia_tandem.mp4",
+      "poster": "https://greedyadventures.com/media/reels/russia_tandem.jpg",
+      "title": "Student course",
+      "caption": "Under canopy, then a first landing on the field.",
+      "country": "Russia",
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "type": "video",
+      "url": "https://greedyadventures.com/media/reels/thailand_student_2.mp4",
+      "poster": "https://greedyadventures.com/media/reels/thailand_student_2.jpg",
+      "title": "A License course",
+      "caption": "Flying solo above the Thai coast.",
+      "country": "Thailand",
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "type": "video",
+      "url": "https://greedyadventures.com/media/reels/russia_student2.mp4",
+      "poster": "https://greedyadventures.com/media/reels/russia_student2.jpg",
+      "title": "Student course",
+      "caption": "Ground drills first, then the wind tunnel.",
+      "country": "Russia",
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "type": "video",
+      "url": "https://greedyadventures.com/media/reels/thailand_tandem.mp4",
+      "poster": "https://greedyadventures.com/media/reels/thailand_tandem.jpg",
+      "title": "Tandem jump",
+      "caption": "Thumbs up at the door, then a minute of freefall.",
+      "country": "Thailand",
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "type": "video",
+      "url": "https://greedyadventures.com/media/reels/russia_student.mp4",
+      "poster": "https://greedyadventures.com/media/reels/russia_student.jpg",
+      "title": "Student course",
+      "caption": "Just landed and still laughing.",
+      "country": "Russia",
+      "playbackVerified": false,
+      "sourceUrl": "https://greedyadventures.com/",
+      "verifiedAt": "2026-12-07"
+    }
+  ],
+  "valueProps": [
+    {
+      "title": "Vetted dropzones",
+      "description": "Licensed. Rated. Checked.",
+      "sourceUrl": "https://greedyadventures.com/",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "title": "Pick your date",
+      "description": "Confirmed on WhatsApp",
+      "sourceUrl": "https://greedyadventures.com/",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "title": "The price you see",
+      "description": "No surprises at the desk",
+      "sourceUrl": "https://greedyadventures.com/",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "title": "Free weather reschedule",
+      "description": "Or your money back",
+      "sourceUrl": "https://greedyadventures.com/",
+      "verifiedAt": "2026-12-07"
+    }
+  ],
+  "contact": {
+    "url": "https://greedyadventures.com/#contact",
+    "phone": null,
+    "email": null,
+    "whatsapp": null,
+    "note": "Use the original site callback dialog; no verified direct number captured.",
+    "sourceUrl": "https://greedyadventures.com/",
+    "verifiedAt": "2026-12-07"
+  },
+  "originalLogoUrl": "https://v2studio.greedyadventures.com/brand/greedy-adventures.png",
+  "finale": {
+    "imageUrl": "https://images.unsplash.com/photo-1659221876406-31a3746f41b9?auto=format&fit=crop&w=1200&q=80",
+    "sourceUrl": "https://greedyadventures.com/",
+    "verifiedAt": "2026-12-07"
+  }
+}
