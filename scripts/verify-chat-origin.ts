@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import { isAllowedChatOrigin } from '../src/lib/ai/origin';
+const request=(origin:string,host?:string)=>new Request('http://127.0.0.1:3000/api/chat',{headers:{origin,...(host?{host}:{})}});
+assert.ok(isAllowedChatOrigin(request('http://localhost:3000'),false,[]));
+assert.ok(isAllowedChatOrigin(request('http://127.0.0.1:3000'),false,[]));
+assert.ok(isAllowedChatOrigin(request('http://localhost:3000','localhost:3000'),true,[]));
+assert.ok(!isAllowedChatOrigin(request('http://localhost:4000'),false,[]));
+assert.ok(!isAllowedChatOrigin(request('https://evil.example'),false,[]));
+assert.ok(!isAllowedChatOrigin(request('null'),false,[]));
+assert.ok(!isAllowedChatOrigin(request('http://localhost:3000'),true,[]));
+assert.ok(isAllowedChatOrigin(request('https://project.vercel.app'),true,['project.vercel.app']));
+assert.ok(!isAllowedChatOrigin(request('https://project.vercel.app.evil.example'),true,['project.vercel.app']));
+assert.ok(!isAllowedChatOrigin(new Request('http://127.0.0.1:3000/api/chat',{headers:{origin:'https://evil.example','x-forwarded-host':'evil.example','x-forwarded-proto':'https'}}),true,[]));
+console.log('PASS: local aliases, public Host, configured deployment hosts; rejects foreign sites, wrong ports, null origins and spoofed forwarded headers.');

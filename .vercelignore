@@ -1,0 +1,8 @@
+.env*
+.git/
+node_modules/
+.next/
+tmp/
+output/
+ai-log/
+*.pdf

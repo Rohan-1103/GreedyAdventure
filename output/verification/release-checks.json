@@ -1,0 +1,91 @@
+{
+  "verifiedAt": "2026-12-07T10:53:34.409Z",
+  "results": [
+    {
+      "name": "Catalog",
+      "passed": true,
+      "durationMs": 66
+    },
+    {
+      "name": "cache",
+      "passed": true,
+      "durationMs": 216
+    },
+    {
+      "name": "context-budget",
+      "passed": true,
+      "durationMs": 701
+    },
+    {
+      "name": "provider-error",
+      "passed": true,
+      "durationMs": 291
+    },
+    {
+      "name": "chat-origin",
+      "passed": true,
+      "durationMs": 247
+    },
+    {
+      "name": "ai-tools",
+      "passed": true,
+      "durationMs": 589
+    },
+    {
+      "name": "database",
+      "passed": true,
+      "durationMs": 2961
+    },
+    {
+      "name": "submissions",
+      "passed": true,
+      "durationMs": 2457
+    },
+    {
+      "name": "persistence",
+      "passed": true,
+      "durationMs": 2037
+    },
+    {
+      "name": "usage",
+      "passed": true,
+      "durationMs": 199
+    },
+    {
+      "name": "chat",
+      "passed": true,
+      "durationMs": 8762
+    },
+    {
+      "name": "ai-ui",
+      "passed": true,
+      "durationMs": 8290
+    },
+    {
+      "name": "confirmation-ui",
+      "passed": true,
+      "durationMs": 12288
+    },
+    {
+      "name": "restoration",
+      "passed": true,
+      "durationMs": 5974
+    },
+    {
+      "name": "TypeScript",
+      "passed": true,
+      "durationMs": 4650
+    },
+    {
+      "name": "Lint",
+      "passed": true,
+      "durationMs": 6508
+    },
+    {
+      "name": "Production build",
+      "passed": true,
+      "durationMs": 10478
+    }
+  ],
+  "liveModel": false
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "name": "media",
+    "tool": "showMedia",
+    "passed": true,
+    "cache": "MISS"
+  },
+  {
+    "name": "booking",
+    "tool": "openBookingCard",
+    "passed": true,
+    "cache": "BYPASS"
+  },
+  {
+    "name": "human",
+    "tool": "offerHumanContact",
+    "passed": true,
+    "cache": "BYPASS"
+  }
+]

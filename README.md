@@ -1,37 +1,42 @@
-# Greedy Adventures
+# Greedy Adventures AI booking assistant
 
-SPEC 01–05: verified catalog, responsive homepage, Neon/Drizzle data layer and accessible chat shell. Live AI, booking and callback submission are not implemented yet.
+A responsive Greedy Adventures homepage with grounded streaming chat, package/photo/video cards, explicit booking confirmation, human callback capture, restored conversations and aggregate usage reporting.
 
-Follow [the structured setup guide](docs/setup.md) for JSON mode, Neon account/configuration, schema push, seeding and verification.
+Repository: https://github.com/Rohan-1103/GreedyAdventure
+Production domain: https://greedy-adventure.vercel.app (current release status: docs/release.md).
 
-## Run locally
+## Run
 
-Use Node.js 20.9+ and npm. Run `npm ci`, then `npm run dev`. Open http://127.0.0.1:3000. No credentials are required.
+Use Node.js 24. Run npm ci, then npm run dev; open http://127.0.0.1:3000. Without credentials the homepage uses JSON; live chat needs private DATABASE_URL and GROQ_API_KEY in ignored .env.local. Placeholders are in .env.example. Never commit real credentials.
 
-```sh
-npx tsc --noEmit
-npm run lint
-npm run build
-npm run verify:catalog
-```
+For a new Neon development database run npm run db:push (review changes), npm run db:seed, then npm run verify:neon. Existing seeded databases need no migration for this release. Use only the approved accounts in agents.md.
 
-`npm start` serves the production build. `.npmrc` keeps the npm cache in ignored `tmp/` because the development machine's C: drive was full.
+## Verify
 
-## Content and design
+Leave the dev server running in another terminal and run npm run verify:release. It covers catalog/cache/grounding checks, isolated Postgres integrity tests, mocked browser journeys, real public video playback, type-check, lint and build. It does not call the live model or create customer bookings.
 
-`data/greedy-adventures.json` is the canonical catalog. Every record carries its source URL and verification date. Package variants retain their own inclusions and native currency. Null means unknown; it must never be converted into an assumed fact.
+Live smoke checks are separate: node scripts/verify-live-cache.mjs verifies real Groq package output and cross-session reuse. npm start serves the production build after stopping the dev server.
 
-Homepage components are isolated in `src/components/homepage/`. The actual source fonts are self-hosted: Inter for text and League Gothic for display headings. Verified source images are stored under `public/images/`, with original URLs retained in the catalog. Package/destination/guide links open the real source pages. Contact opens the source site's contact section; this preview does not submit visitor details.
+## Why this stack
 
-See `docs/source-review.md` for discrepancies and `docs/verification.md` for SPEC 1–3 results. Desktop/mobile comparison screenshots and machine-readable browser results are under `output/verification/`.
+- Next.js App Router, TypeScript and Tailwind provide a small deployable full-stack application with shared brand styling.
+- Vercel AI SDK (ai and @ai-sdk/react) is open-source and headless, supporting streaming and custom tool cards without imposing a default chat template. Client-rendered booking tools wait for explicit confirmation.
+- Groq openai/gpt-oss-120b is the current user-selected live model. It replaced DeepSeek/Gateway after Gateway billing verification blocked use. Low reasoning and one model generation per turn control the observed 8,000 TPM allowance; shared minute limits still apply.
+- Neon and Drizzle provide seven relational tables, JSONB message/tool parts, source metadata, scoped idempotency constraints and precise cost estimates.
+- intent.md records founder approval for Codex as an exception to the PDF's Claude Code/Cursor wording. Original AI records remain unchanged.
 
-## Manual verification
+## Correctness and caching
 
-1. Load the homepage at 1440px and 375px widths. Check all sections, readable cards, intact photos, and no horizontal overflow.
-2. Tab from the address bar: the skip link becomes visible. Follow navigation to Destinations, Learn, Blog, and Contact.
-3. Follow an experience and compare its package price/inclusions with the original site. Destination starting prices can differ from experience prices.
-4. Play and pause a Memories video. Follow a blog guide and contact CTA.
+The versioned JSON catalog is the factual source; database reads take precedence. Unknown facts remain unknown and trigger a human offer. Source destination starting prices sometimes differ from detailed package prices; docs/source-review.md records the discrepancies.
 
-## Scope still pending
+Model tools cannot insert bookings or callbacks. Only Confirm Booking or Request Callback invokes the validated session-authenticated write endpoint. Retries return existing references. A booking is the visitor's confirmed request, not payment, guaranteed inventory or operator acceptance. No external message is automatically sent.
 
-Live AI, package/media chat cards, confirmation-gated booking, callback capture, sessions and telemetry belong to later specs. The seven-table database schema is ready, but the current UI cannot write booking rows or log chat turns. Deployment and live Neon checks remain pending private configuration.
+Exact public first-turn answers use a bounded five-minute instance-local cache. Private/follow-up/booking/callback/error/aborted states are excluded. Keys include catalog, prompt and model fingerprints. Catalog reads cache for 30 seconds; preview/booking confirmation paths read fresh data. Hits preserve separate visitor transcripts and log zero provider usage. This is not a distributed cache or shared rate limiter; see docs/caching.md.
+
+## Deployment and handoff
+
+Vercel imports main from this repository. Configure private production DATABASE_URL and GROQ_API_KEY, then deploy/redeploy. Local .env.local is not uploaded automatically. Schema pushes and seeds never run during builds.
+
+See docs/release.md for release evidence and the 30-minute walkthrough, docs/setup-ai.md for Groq, docs/setup-confirmations.md for booking/callbacks and docs/setup-persistence.md for sessions/usage. Public aggregate metrics are at /admin/observability, with no customer PII or transcripts.
+
+Known limits: per-instance caches reset on cold start; no distributed queue, payments, live inventory, operator integration or automatic WhatsApp delivery. Physical phone keyboard testing remains pending. New release notes disclose historical prompt-log gaps rather than fabricating missing prompts.

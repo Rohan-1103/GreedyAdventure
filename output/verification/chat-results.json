@@ -6,7 +6,7 @@
     "escape": true,
     "focusTrap": true,
     "noOverflow": true,
-    "noPostRequests": true,
+    "controlledErrorRequest": true,
     "errors": []
   },
   {
@@ -16,7 +16,7 @@
     "escape": true,
     "focusTrap": true,
     "noOverflow": true,
-    "noPostRequests": true,
+    "controlledErrorRequest": true,
     "errors": []
   }
 ]

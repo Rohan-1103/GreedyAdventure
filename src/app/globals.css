@@ -7,3 +7,7 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
 @font-face{font-family:'League Gothic';src:url('/fonts/league-gothic.woff2') format('woff2');font-weight:400;font-display:swap}h1,h2{font-family:'League Gothic','Arial Narrow',sans-serif;text-transform:uppercase;font-weight:400!important;letter-spacing:.015em!important}.hero h1{font-size:clamp(42px,5.2vw,76px)}.hero-shade{background:#11182708}.experience-grid{grid-template-columns:repeat(4,204px)}.course-grid{grid-template-columns:repeat(2,204px)}.experience h3{font-size:16px}.experience-body{padding:14px}.experience-foot{flex-wrap:wrap}.experience-foot strong{font-size:17px}@media(max-width:960px){.experience-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.experience-grid{grid-template-columns:1fr}.hero h1{font-size:42px;max-width:340px}}
+
+.usage-table{width:100%;border-collapse:collapse;margin:24px 0;font-size:14px}.usage-table th,.usage-table td{text-align:left;padding:12px;border-bottom:1px solid var(--line)}.usage-table th{font-weight:600}.usage-table+h2{margin-top:32px}
+
+.usage-table{table-layout:fixed}.usage-table th,.usage-table td{overflow-wrap:anywhere}

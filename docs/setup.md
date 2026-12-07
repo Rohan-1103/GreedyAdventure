@@ -1,5 +1,39 @@
 # SPEC 04–05 setup guide
 
+For the current SPEC 09–10 booking/callback flows, use [setup-confirmations.md](setup-confirmations.md). No new database migration or credentials are required. Earlier disabled-send/no-submission instructions below describe the SPEC 05 stage; current Groq configuration is in [setup-ai.md](setup-ai.md).
+
+## Current verified status and remaining steps
+
+On 7 December 2026, live Neon verification passed: six destinations, twelve packages and complete canonical JSON parity. Schema push and two seed runs also succeeded in the user's terminal. You do not need to repeat schema push or seed unless the schema or catalog changes.
+
+Copy only commands inside the code blocks. Do not paste the opening ` ```powershell ` or closing ` ``` ` markers into PowerShell: those are Markdown formatting, not commands.
+
+For the chat check, use **two separate PowerShell terminals** in `D:\Greedy Adventures`:
+
+**Terminal 1 — start the site and leave this running:**
+
+```powershell
+npm run dev
+```
+
+Wait for `Ready` and confirm the address is `http://127.0.0.1:3000`. If Next.js chooses another port, stop the duplicate server and make port 3000 available before using the current test script.
+
+**Terminal 2 — run the checks:**
+
+```powershell
+npm run verify:neon
+npm run verify:chat
+npx tsc --noEmit
+npm run lint
+npm run build
+```
+
+`ERR_CONNECTION_REFUSED` from the chat check means the local server is not reachable; it does not indicate a Neon connection failure. The `verify:database` message saying live Neon is not verified refers only to that isolated local test; `verify:neon` is the separate live check.
+
+After the build, you may stop the dev server with Ctrl+C and run `npm start` to inspect the production version locally. Do not run dev and production servers on port 3000 simultaneously.
+
+For Vercel, complete **Deploy on Vercel** below: import the GitHub repository, add the same private `DATABASE_URL` to the intended Vercel environment, then deploy/redeploy. The local `.env.local` is intentionally excluded from Git and is not automatically uploaded to Vercel. No AI provider key is required for SPEC 05; sending remains disabled until SPEC 06.
+
 ## 1. Run in local JSON mode
 
 Use Node.js 20.9+ and npm. Run `npm ci`, then `npm run dev`. Open http://127.0.0.1:3000. Leave `DATABASE_URL` unset: no credentials are needed for the homepage or chat shell.
@@ -47,7 +81,7 @@ Both seed runs should succeed with six destination rows and twelve package rows.
 
 The read-only live verifier checks counts and complete canonical-catalog equivalence without printing credentials or customer records. Restart `npm run dev` after changing `.env.local`. A configured outage, invalid connection, or unseeded database displays a catalog error, with no silent JSON fallback. Remove the variable and restart to deliberately return to local mode.
 
-Live Neon remains unverified by the agent because no credentials were present. Local PGlite tests do not prove live Neon connectivity.
+Live Neon has now passed the separate read-only verifier in this workspace. Local PGlite tests alone do not prove live Neon connectivity.
 
 ## 5. Run local checks
 

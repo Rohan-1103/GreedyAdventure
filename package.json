@@ -13,16 +13,29 @@
     "db:seed": "tsx src/db/seed.ts",
     "verify:database": "tsx scripts/verify-database.ts",
     "verify:chat": "node scripts/verify-chat.mjs",
-    "verify:neon": "tsx scripts/verify-neon.ts"
+    "verify:neon": "tsx scripts/verify-neon.ts",
+    "verify:ai-tools": "tsx scripts/verify-ai-tools.ts",
+    "verify:ai-ui": "node scripts/verify-ai-ui.mjs",
+    "verify:submissions": "tsx scripts/verify-submissions.ts",
+    "verify:confirmation-ui": "node scripts/verify-confirmation-ui.mjs",
+    "verify:persistence": "tsx scripts/verify-persistence.ts",
+    "verify:restoration": "node scripts/verify-restoration.mjs",
+    "verify:usage": "tsx scripts/verify-usage.ts",
+    "verify:cache": "tsx scripts/verify-cache.ts",
+    "verify:release": "node scripts/verify-release.mjs"
   },
   "dependencies": {
+    "@ai-sdk/groq": "^3.0.86",
+    "@ai-sdk/react": "^3.0.346",
     "@neondatabase/serverless": "^1.2.2",
+    "ai": "^6.0.343",
     "dotenv": "^18.0.10",
     "drizzle-orm": "^0.45.4",
     "next": "latest",
     "react": "latest",
     "react-dom": "latest",
-    "server-only": "^0.0.1"
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@electric-sql/pglite": "^0.6.1",
@@ -37,5 +50,8 @@
     "tailwindcss": "latest",
     "tsx": "^4.23.15",
     "typescript": "latest"
+  },
+  "engines": {
+    "node": "24.x"
   }
 }

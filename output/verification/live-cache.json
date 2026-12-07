@@ -1,0 +1,12 @@
+[
+  {
+    "request": 1,
+    "cache": "MISS",
+    "latencyMs": 4432
+  },
+  {
+    "request": 2,
+    "cache": "HIT",
+    "latencyMs": 1668
+  }
+]
