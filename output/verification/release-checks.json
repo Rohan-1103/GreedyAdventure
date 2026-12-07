@@ -1,90 +1,105 @@
 {
-  "verifiedAt": "2026-12-07T10:53:34.409Z",
+  "verifiedAt": "2026-12-07T15:50:21.034Z",
   "results": [
     {
       "name": "Catalog",
       "passed": true,
-      "durationMs": 66
+      "durationMs": 63
     },
     {
       "name": "cache",
       "passed": true,
-      "durationMs": 216
+      "durationMs": 320
+    },
+    {
+      "name": "prices",
+      "passed": true,
+      "durationMs": 793
     },
     {
       "name": "context-budget",
       "passed": true,
-      "durationMs": 701
+      "durationMs": 660
     },
     {
       "name": "provider-error",
       "passed": true,
-      "durationMs": 291
+      "durationMs": 204
     },
     {
       "name": "chat-origin",
       "passed": true,
-      "durationMs": 247
+      "durationMs": 224
     },
     {
       "name": "ai-tools",
       "passed": true,
-      "durationMs": 589
+      "durationMs": 547
     },
     {
       "name": "database",
       "passed": true,
-      "durationMs": 2961
+      "durationMs": 2435
     },
     {
       "name": "submissions",
       "passed": true,
-      "durationMs": 2457
+      "durationMs": 2622
     },
     {
       "name": "persistence",
       "passed": true,
-      "durationMs": 2037
+      "durationMs": 2264
     },
     {
       "name": "usage",
       "passed": true,
-      "durationMs": 199
+      "durationMs": 208
     },
     {
       "name": "chat",
       "passed": true,
-      "durationMs": 8762
+      "durationMs": 10802
+    },
+    {
+      "name": "chat-prices",
+      "passed": true,
+      "durationMs": 7008
+    },
+    {
+      "name": "chat-reading",
+      "passed": true,
+      "durationMs": 10902
     },
     {
       "name": "ai-ui",
       "passed": true,
-      "durationMs": 8290
+      "durationMs": 13507
     },
     {
       "name": "confirmation-ui",
       "passed": true,
-      "durationMs": 12288
+      "durationMs": 13428
     },
     {
       "name": "restoration",
       "passed": true,
-      "durationMs": 5974
+      "durationMs": 4621
     },
     {
       "name": "TypeScript",
       "passed": true,
-      "durationMs": 4650
+      "durationMs": 3800
     },
     {
       "name": "Lint",
       "passed": true,
-      "durationMs": 6508
+      "durationMs": 8165
     },
     {
       "name": "Production build",
       "passed": true,
-      "durationMs": 10478
+      "durationMs": 13263
     }
   ],
   "liveModel": false

@@ -39,4 +39,6 @@ Vercel imports main from this repository. Configure private production DATABASE_
 
 See docs/release.md for release evidence and the 30-minute walkthrough, docs/setup-ai.md for Groq, docs/setup-confirmations.md for booking/callbacks and docs/setup-persistence.md for sessions/usage. Public aggregate metrics are at /admin/observability, with no customer PII or transcripts.
 
+For complete price lists, formatted chat responses and location-based currency estimates, see [currency and price setup](docs/currency-and-prices.md). Currency estimates need no additional key or database migration.
+
 Known limits: per-instance caches reset on cold start; no distributed queue, payments, live inventory, operator integration or automatic WhatsApp delivery. Physical phone keyboard testing remains pending. New release notes disclose historical prompt-log gaps rather than fabricating missing prompts.

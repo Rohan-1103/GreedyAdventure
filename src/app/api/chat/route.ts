@@ -15,6 +15,7 @@ import { createTools } from '@/lib/ai/tools';
 import { budgetHistory, compactSystem } from '@/lib/ai/context';
 import { isAllowedChatOrigin } from '@/lib/ai/origin';
 import { providerErrorMessage } from '@/lib/ai/provider-error';
+import {priceRequest} from '@/lib/ai/price-intent';
 export const maxDuration=60;
 const modelId='openai/gpt-oss-120b';
 const input=z.object({messages:z.array(z.object({id:z.string().min(1).max(100),role:z.enum(['user','assistant']),parts:z.array(z.unknown()).max(100)})).min(1).max(100)});
@@ -46,7 +47,10 @@ export async function POST(request:Request) {
   const hit=cacheKey?publicAnswers.get(cacheKey):undefined;
   if(hit){const parts=hit.map(p=>('toolCallId' in p?{...p,toolCallId:randomUUID()}:p));const [saved]=await db.insert(chatMessages).values({sessionId,clientMessageId:assistantId,role:'assistant',parts}).returning({id:chatMessages.id});await log({messageId:saved.id,finishReason:'cache-hit',promptTokens:0,completionTokens:0,cachedTokens:0,totalTokens:0,estimatedCostUsd:'0',latencyMs:Date.now()-started,toolsInvoked:parts.flatMap(p=>p.type.startsWith('tool-')?[p.type.slice(5)]:[])});return cachedStream(parts,assistantId);}
   let completed=false;
-  const result=streamText({model:createGroq({apiKey:process.env.GROQ_API_KEY})(modelId),system:compactSystem(catalog,question),messages:await convertToModelMessages(modelHistory),tools:createTools(catalog),stopWhen:stepCountIs(1),maxOutputTokens:800,maxRetries:0,abortSignal:request.signal,providerOptions:{groq:{reasoningEffort:'low',parallelToolCalls:false}},
+  const priceDestinations=priceRequest(question,catalog);
+  const tools=createTools(catalog);
+  if(priceDestinations!==null){const execute=tools.showPrices.execute!;tools.showPrices.execute=(_input,options)=>execute({destinationIds:priceDestinations},options);}
+  const result=streamText({model:createGroq({apiKey:process.env.GROQ_API_KEY})(modelId),system:compactSystem(catalog,question),messages:await convertToModelMessages(modelHistory),tools,toolChoice:priceDestinations!==null?{type:'tool',toolName:'showPrices'}:'auto',stopWhen:stepCountIs(1),maxOutputTokens:800,maxRetries:0,abortSignal:request.signal,providerOptions:{groq:{reasoningEffort:'low',parallelToolCalls:false}},
     onFinish:async({totalUsage,finishReason,steps})=>{
       completed=finishReason!=='error'&&finishReason!=='length';
       await log({promptTokens:totalUsage.inputTokens??null,completionTokens:totalUsage.outputTokens??null,cachedTokens:totalUsage.inputTokenDetails?.cacheReadTokens??null,totalTokens:totalUsage.totalTokens??null,estimatedCostUsd:usageCost(totalUsage.inputTokens,totalUsage.outputTokens,totalUsage.inputTokenDetails?.cacheReadTokens),latencyMs:Date.now()-started,finishReason,toolsInvoked:steps.flatMap(s=>s.toolCalls.map(t=>t.toolName))});

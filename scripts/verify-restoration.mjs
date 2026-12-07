@@ -8,6 +8,7 @@ for(const width of [1440,375]){
  await page.route('**/api/confirmations?*',r=>r.fulfill({json:r.request().url().includes('callback%3A')?{callback:{id:'existing-callback',status:'pending'}}:{booking:receipt}}));
  await page.route('**/api/packages/*',r=>r.fulfill({json:{id:'test-package',title:'Test package',inclusions:[]}}));
  page.on('request',r=>{if(r.method()==='POST')posts++;});
+ await page.addInitScript(()=>localStorage.setItem('ga_currency_preference',JSON.stringify({country:'',currency:null})));
  await page.goto('http://127.0.0.1:3000');await page.getByRole('button',{name:'Ask about your jump',exact:true}).click();await page.getByText('Reference: existing-booking',{exact:true}).waitFor();await page.getByText('Reference: existing-callback',{exact:true}).waitFor();assert.equal(await page.getByRole('button',{name:'Confirm Booking',exact:true}).count(),0);assert.equal(posts,0);
  await page.reload();await page.getByRole('button',{name:'Ask about your jump',exact:true}).click();await page.getByText('Reference: existing-booking',{exact:true}).waitFor();assert.equal(posts,0);assert.equal(await page.evaluate(()=>localStorage.getItem('ga_session_id')),'test-session');await page.screenshot({path:`output/verification/restored-${width}.png`});await page.close();
 }

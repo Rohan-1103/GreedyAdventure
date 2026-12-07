@@ -7,6 +7,7 @@ for(const width of [1440,375]){
  const page=await browser.newPage({viewport:{width,height:900}});const requests=[];const errors=[];
  page.on('request',r=>{if(r.method()==='POST')requests.push(r.url());});page.on('pageerror',e=>errors.push(e.message));
  await page.route('**/api/chat',r=>r.fulfill({status:503,contentType:'application/json',body:JSON.stringify({error:'Test provider unavailable'})}));
+ await page.addInitScript(()=>localStorage.setItem('ga_currency_preference',JSON.stringify({country:'',currency:null})));
  await page.goto('http://127.0.0.1:3000',{waitUntil:'networkidle'});
  const launch=page.getByRole('button',{name:'Ask about your jump',exact:true});await launch.click();
  const dialog=page.getByRole('dialog');await dialog.waitFor({state:'visible'});
