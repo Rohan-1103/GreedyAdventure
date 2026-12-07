@@ -22,7 +22,8 @@
     "verify:restoration": "node scripts/verify-restoration.mjs",
     "verify:usage": "tsx scripts/verify-usage.ts",
     "verify:cache": "tsx scripts/verify-cache.ts",
-    "verify:release": "node scripts/verify-release.mjs"
+    "verify:release": "node scripts/verify-release.mjs",
+    "verify:chat-reading": "node scripts/verify-chat-reading.mjs"
   },
   "dependencies": {
     "@ai-sdk/groq": "^3.0.86",
