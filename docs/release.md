@@ -36,3 +36,11 @@ The release includes a concise README, setup guides, source evidence, original a
 No payment processing, live operator inventory, availability guarantee, automatic WhatsApp delivery, distributed cache/queue or customer authentication is claimed. A confirmed row records the user's confirmed request and still needs operator acceptance. TTL caches reset on cold starts and cannot prevent shared Groq organization rate limits across many users.
 
 The existing ai-log files are immutable. ai-log/release-notes-2026-12-07.md is a new process note disclosing missing later raw prompt history, not a reconstructed log. Existing records were not tidied or rewritten.
+
+## Chat pricing and currency update — 7 December 2026
+
+Commit `853fd66` deployed successfully to the production site. Assistant text now renders safe Markdown; broad price questions use an untruncated price list rather than limited package cards. Package actions have a spaced source link and a right-aligned rounded Book Now button. Before the first question, visitors choose their country/region and display currency or opt into original currencies. Original prices remain canonical; sourced, dated estimates are presentation only.
+
+The full release suite passed, including type-check, lint, production build, booking/callback safety, persistence, response reading position and new Markdown/price/currency tests. The deployed app passed the same controlled desktop/mobile price UI checks. A separate real Groq request returned all 12 canonical price rows, no package cards, a restored Neon transcript and live INR estimates from Frankfurter dated 7 December 2026. No booking or callback was submitted. Evidence: `output/verification/live-prices.json`, `live-prices.png`, `chat-prices-1440.png`, `chat-prices-375.png` and `release-checks.json`.
+
+See [currency and price setup](currency-and-prices.md). No additional secret or database migration is needed. Native prices remain available during exchange-rate outages. Existing AI logs and the assignment PDF were verified unchanged; staged files were scanned for credentials before publication.

@@ -1,0 +1,17 @@
+{
+  "verifiedAt": "2026-12-07T15:53:34.528Z",
+  "base": "https://greedy-adventure.vercel.app",
+  "priceCount": 12,
+  "packageCards": 0,
+  "fxSource": "Frankfurter",
+  "fxDates": {
+    "USD": "2026-12-07",
+    "AED": "2026-12-07",
+    "THB": "2026-12-07"
+  },
+  "cache": "MISS",
+  "restoration": true,
+  "nativePrices": true,
+  "convertedEstimates": true,
+  "bookingsOrCallbacksSubmitted": false
+}
