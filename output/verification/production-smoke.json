@@ -1,0 +1,14 @@
+{
+  "base": "https://greedy-adventure.vercel.app",
+  "verifiedAt": "2026-12-07T11:08:11.099Z",
+  "checks": {
+    "neonSession": true,
+    "sessionIsolation": true,
+    "liveGroqPackages": true,
+    "persistedTranscript": true,
+    "groundedPrices": true,
+    "desktopMobileReload": true,
+    "publicAggregateDashboard": true
+  },
+  "answerCache": "MISS"
+}

@@ -28,3 +28,7 @@ Groq lists this model with tool-use support. Its listing and tool-use capability
 Cost estimates use the current listed rates per million tokens: $0.33 uncached input, $0.17 cached input, $0.71 output. Cached tokens are not double-counted; unavailable usage produces a null estimate. Existing historical usage rows retain their original model/cost. Earlier planning docs describe the superseded DeepSeek decision; original AI logs remain unchanged.
 
 Run `npx tsc --noEmit`, `npm run lint`, `npm run build`, `npm run verify:ai-tools` and `npm run verify:ai-ui` for deterministic checks. UI tests use mocked streams, not live inference. No `GROQ_API_KEY` was present at provider-switch time, so live Groq responses and telemetry remain pending configuration.
+
+## Current production verification
+
+The Groq key has been configured as a private Production-only Vercel Secret after explicit user approval. The deployed app at https://greedy-adventure.vercel.app passed a real GPT OSS package request and server transcript restoration on 7 December 2026. Earlier missing-key notes describe the historical setup stage. See docs/release.md for final evidence and limits.

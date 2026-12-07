@@ -17,9 +17,11 @@ The runtime dependency audit reported zero known vulnerabilities. The original p
 Repository: https://github.com/Rohan-1103/GreedyAdventure
 Production domain: https://greedy-adventure.vercel.app
 
-Vercel account was verified as rohangoswami1134@gmail.com, with project greedy-adventure linked to this repository's main branch. The previous production deployment was the original first commit; publication of the verified release is required before calling the release production-verified. The existing GROQ_API_KEY was imported as a Production-only Secret after explicit user approval. Production DATABASE_URL was present in the project's settings. Secret values were not revealed.
+Vercel account was verified as rohangoswami1134@gmail.com. Project greedy-adventure is linked to this repository's main branch. After explicit user approval, the existing GROQ_API_KEY was imported as a Production-only Secret; its value was never displayed or committed. Existing production DATABASE_URL was retained.
 
-Deployment status will be updated after the release commit is pushed and the public application is verified. A local passing build is not a claim that the new production deployment works.
+Release commit f4ee859a18864ca18067d33ec521662f7ea2ccec deployed successfully and Vercel reported Ready. The public URL was verified with a real Groq package question, grounded THB prices, Neon session/transcript persistence, foreign-session rejection, desktop/mobile reload restoration and the aggregate-only dashboard. Evidence: output/verification/production-smoke.json and production-1440.png / production-375.png. No real booking or callback was submitted during this production smoke check; those write semantics were verified by the isolated service and mocked browser tests above.
+
+The release includes a concise README, setup guides, source evidence, original assignment PDF, preserved AI records, new honest release notes and executable verification scripts. Git history retains the original first commit and the subsequent implementation/release commits without rewriting history. The production code is the verified runtime; the follow-up documentation commit records these deployment results.
 
 ## Thirty-minute walkthrough
 
