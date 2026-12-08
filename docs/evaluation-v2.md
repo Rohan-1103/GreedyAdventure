@@ -17,3 +17,11 @@ A named experience booking request opens a disclosed variant for review (the che
 5. Set `$env:EVAL_REPORT_PATH='eval-report-v2.html'` and run `node scripts/build-eval-report.mjs`. The original `eval-report.html` is not overwritten.
 
 The harness now reads SQL `DATE` as text, waits for restored messages before measuring their count, samples first assistant content rather than the speaker label, and closes independent browser contexts promptly to limit memory and disk pressure. No production responses are mocked. The original v1 report retains its original measurements and disclosed adjudication; v2 does not inherit its failed assertions or diagnoses.
+
+## Completed v2 results
+
+The production application at commit `21c81f6` passed all 28 cases, including 24 completed live chat queries and a second course-context/reload flow. v1 recorded 19 pass, 4 partial and 5 fail. The v2 run verified exactly one new synthetic booking and one callback in its own sessions, zero premature customer writes, playable Pattaya video, loaded multi-destination photos, and desktop/mobile brand checks. A missing verified Dubai video remains an explicit source gap.
+
+Unique scoped Neon usage rows total 6,899 provider tokens and USD 0.00236681 estimated cost, including one completed query from an interrupted browser-startup attempt. This is about 65% fewer tokens than v1's 19,969; it is an observation from these cases, not a throughput guarantee. The setup attempt and its cost are retained separately in the report. First-content timing is a sampled DOM proxy with disclosed coverage, not provider TTFT. The original report's SHA-256 remains `2559a767a2a1016d215c36c03d4ce0e6cfd7baf58affde6b8c05267c05d7fc82`.
+
+The generated local deliverable is `eval-report-v2.html`; source data is under `output/evaluation/EVAL-V2-2026-12-08T19-39-53-619Z/`. Reports and raw session evidence are local artifacts and are not automatically published with the application.

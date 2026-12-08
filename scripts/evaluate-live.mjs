@@ -11,6 +11,7 @@ const runId=(process.env.EVAL_PREFIX??'EVAL-')+new Date().toISOString().replace(
 const folder='output/evaluation/'+runId;await mkdir(folder,{recursive:true});
 const results=[];const groups=new Map();const tokenWindow=[];
 const report={runId,base,startedAt:new Date().toISOString(),commit:execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim(),version:process.env.EVAL_VERSION??'1',deploymentUrl:process.env.EVAL_DEPLOYMENT_URL??null,results,syntheticContact:{name:runId,phone:'+12025550123'},notes:['All prompts sent by typing in the live widget. No mocked application endpoints or model outputs.','Database reads are restricted to evaluation-created session IDs. No existing customer records are read.','TTFT is approximate time to first visible assistant text/card, measured by DOM polling; not provider/network TTFT.','Model turns paced using measured tokens to avoid deliberately flooding the 8,000 TPM organization allowance. First failures are retained; no automatic query retry.']};
+if(process.env.EVAL_SETUP_EVIDENCE){report.setupAttempt=JSON.parse(await readFile(process.env.EVAL_SETUP_EVIDENCE,'utf8'));report.notes.push('An earlier setup attempt was stopped after two pre-query hydration timing failures. Its one completed query and usage remain in the supplemental evidence and are included in aggregate cost.');}
 const save=()=>writeFile(folder+'/results.json',JSON.stringify(report,null,2)+'\n');
 const browser=await chromium.launch({channel:'msedge',headless:true});
 async function db(id){
@@ -26,7 +27,7 @@ async function group(key,mobile=false){
  if(groups.has(key))return groups.get(key);
  const context=await browser.newContext({viewport:{width:mobile?375:1440,height:900},reducedMotion:'reduce'});const page=await context.newPage();const errors=[];
  page.on('pageerror',e=>errors.push(e.message));
- await page.goto(base,{waitUntil:'domcontentloaded'});await page.getByRole('button',{name:'Ask about your jump',exact:true}).click();await page.getByRole('button',{name:'Use original currencies',exact:true}).click();
+ await page.goto(base,{waitUntil:'load'});for(let attempt=0;attempt<4;attempt++){if(await page.locator('dialog[open]').count())break;await page.getByRole('button',{name:'Ask about your jump',exact:true}).click();await page.waitForTimeout(400);}await page.getByRole('button',{name:'Use original currencies',exact:true}).click();
  await page.waitForFunction(()=>localStorage.getItem('ga_session_id'));const id=await page.evaluate(()=>localStorage.getItem('ga_session_id'));
  const initial=await db(id);if(initial.sessions.length!==1)throw Error('Production session is not present in the configured Neon database. No customer writes will be attempted.');
  const g={context,page,id,errors,mobile};groups.set(key,g);return g;
