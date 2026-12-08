@@ -16,6 +16,7 @@ import { budgetHistory, compactSystem } from '@/lib/ai/context';
 import { isAllowedChatOrigin } from '@/lib/ai/origin';
 import { providerErrorMessage } from '@/lib/ai/provider-error';
 import {priceRequest} from '@/lib/ai/price-intent';
+import {catalogResponse} from '@/lib/ai/catalog-response';
 import {contactRequest} from '@/lib/ai/contact-intent';
 import {conversionRequest,conversionAnswer} from '@/lib/ai/conversion-intent';
 export const maxDuration=60;
@@ -46,12 +47,13 @@ export async function POST(request:Request) {
   const log=onceLog<Partial<typeof llmUsageLogs.$inferInsert>>(async values=>{try{await db.update(llmUsageLogs).set(values).where(eq(llmUsageLogs.id,usageRow.id));}catch{console.error('[chat] Usage persistence failed');throw Error('Usage persistence failed');}});
   const question=messages.at(-1)!.parts.flatMap(p=>p.type==='text'?[p.text]:[]).join(' ');
   const prior=stored.filter(m=>m.clientMessageId!==messages.at(-1)!.id);
-  const contact=contactRequest(question,prior);
+  const contact=contactRequest(question,prior,catalog);
   const conversion=contact===null?conversionRequest(question):null;
-  if(contact!==null||conversion){
-   const parts:UIMessage['parts']=contact!==null?[{type:'tool-offerHumanContact',toolCallId:randomUUID(),state:'output-available',input:{reason:contact},output:{question:contact,url:catalog.contact.url,note:'Review this form before submitting. Opening it saves no callback request.'}}]:[{type:'text',text:await conversionAnswer(conversion!)}];
+  const grounded=contact===null&&!conversion?catalogResponse(question,prior.filter(m=>m.role==='user').map(m=>m.content??''),catalog):null;
+  if(contact!==null||conversion||grounded){
+   const parts:UIMessage['parts']=contact!==null?[{type:'tool-offerHumanContact',toolCallId:randomUUID(),state:'output-available',input:{reason:contact},output:{question:contact,url:catalog.contact.url,note:'Review this form before submitting. Opening it saves no callback request.'}}]:grounded??[{type:'text',text:await conversionAnswer(conversion!)}];
    const [saved]=await db.insert(chatMessages).values({sessionId,clientMessageId:assistantId,role:'assistant',parts}).returning({id:chatMessages.id});
-   await log({messageId:saved.id,finishReason:'server-response',promptTokens:0,completionTokens:0,cachedTokens:0,totalTokens:0,estimatedCostUsd:'0',latencyMs:Date.now()-started,toolsInvoked:contact!==null?['offerHumanContact']:[]});
+   await log({messageId:saved.id,finishReason:'server-response',promptTokens:0,completionTokens:0,cachedTokens:0,totalTokens:0,estimatedCostUsd:'0',latencyMs:Date.now()-started,toolsInvoked:parts.flatMap(p=>p.type.startsWith('tool-')?[p.type.slice(5)]:[])});
    return cachedStream(parts,assistantId,'BYPASS');
   }
   const cacheKey=answerCacheKey(question,stored.length,catalog,modelId);

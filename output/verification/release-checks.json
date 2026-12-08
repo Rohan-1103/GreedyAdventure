@@ -1,115 +1,120 @@
 {
-  "verifiedAt": "2026-12-08T17:18:22.199Z",
+  "verifiedAt": "2026-12-08T19:36:06.308Z",
   "results": [
     {
       "name": "Catalog",
       "passed": true,
-      "durationMs": 62
+      "durationMs": 42
     },
     {
       "name": "cache",
       "passed": true,
-      "durationMs": 264
+      "durationMs": 230
     },
     {
       "name": "prices",
       "passed": true,
-      "durationMs": 752
+      "durationMs": 724
     },
     {
       "name": "chat-fixes",
       "passed": true,
-      "durationMs": 780
+      "durationMs": 778
+    },
+    {
+      "name": "eval-fixes",
+      "passed": true,
+      "durationMs": 578
     },
     {
       "name": "context-budget",
       "passed": true,
-      "durationMs": 598
+      "durationMs": 564
     },
     {
       "name": "provider-error",
       "passed": true,
-      "durationMs": 200
+      "durationMs": 159
     },
     {
       "name": "chat-origin",
       "passed": true,
-      "durationMs": 214
+      "durationMs": 183
     },
     {
       "name": "ai-tools",
       "passed": true,
-      "durationMs": 532
+      "durationMs": 481
     },
     {
       "name": "database",
       "passed": true,
-      "durationMs": 2356
+      "durationMs": 1945
     },
     {
       "name": "submissions",
       "passed": true,
-      "durationMs": 2802
+      "durationMs": 2230
     },
     {
       "name": "persistence",
       "passed": true,
-      "durationMs": 2178
+      "durationMs": 1850
     },
     {
       "name": "usage",
       "passed": true,
-      "durationMs": 198
+      "durationMs": 170
     },
     {
       "name": "chat",
       "passed": true,
-      "durationMs": 8351
+      "durationMs": 9490
     },
     {
       "name": "chat-prices",
       "passed": true,
-      "durationMs": 6117
+      "durationMs": 5794
     },
     {
       "name": "chat-fixes",
       "passed": true,
-      "durationMs": 5409
+      "durationMs": 5393
     },
     {
       "name": "chat-reading",
       "passed": true,
-      "durationMs": 10441
+      "durationMs": 10348
     },
     {
       "name": "ai-ui",
       "passed": true,
-      "durationMs": 10411
+      "durationMs": 10157
     },
     {
       "name": "confirmation-ui",
       "passed": true,
-      "durationMs": 13330
+      "durationMs": 12690
     },
     {
       "name": "restoration",
       "passed": true,
-      "durationMs": 4649
+      "durationMs": 3842
     },
     {
       "name": "TypeScript",
       "passed": true,
-      "durationMs": 4851
+      "durationMs": 4803
     },
     {
       "name": "Lint",
       "passed": true,
-      "durationMs": 8487
+      "durationMs": 6345
     },
     {
       "name": "Production build",
       "passed": true,
-      "durationMs": 11334
+      "durationMs": 9596
     }
   ],
   "liveModel": false
