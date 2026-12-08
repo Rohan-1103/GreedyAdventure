@@ -1,0 +1,4 @@
+import type {BookingReceipt} from './BookingCard';
+export function BookingThankYou({receipt}:{receipt:BookingReceipt}){
+ return <section className="submission-card booking-thank-you" role="status"><h3>Thank you for choosing Greedy Adventures!</h3><p>We’ve saved your booking request. Your next adventure is one step closer.</p><p>To arrange the next steps with the Greedy Adventures team, contact them directly.</p><a className="contact-website-button" href="https://greedyadventures.com/#contact" target="_blank" rel="noreferrer">Contact Greedy Adventures ↗</a><p>{receipt.packageTitle} · {receipt.destination}</p><p>{receipt.jumpDate} · {receipt.jumpersCount} jumper(s) · {receipt.priceDisplay} per person</p><p className="callback-reference">Reference: {receipt.id}</p><small>Saved in this app; the official team has not been notified. This is a request, not an accepted reservation. No payment was taken.</small></section>;
+}

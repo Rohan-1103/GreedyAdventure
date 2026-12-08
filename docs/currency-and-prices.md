@@ -11,6 +11,8 @@ Requests such as **Just need pricing for AFF** filter by the verified experience
 
 A currency-only follow-up retains the preceding price selection from the session's recent questions: AFF prices followed by **show prices in INR** remains AFF-only. An explicit **show all prices in INR** resets the selection to all verified packages.
 
+Explicit conversions such as **Convert 100 AED → USD** use the validated reference-rate service directly. With no amount, **AED to USD conversion rate** displays a one-unit reference conversion. The result includes its date, source and approximate status; failures show a retry/contact option rather than an invented rate. An arrow/“to” currency pair sets the display preference to the target currency. Explicit conversions and contact-consent responses do not call the model or enter the shared answer cache; they still persist session messages and zero-provider-token telemetry.
+
 ## Exchange-rate service
 
 `GET /api/exchange-rates?currency=INR` fetches public reference rates from [Frankfurter v2](https://frankfurter.dev/). Supported display currencies: INR, USD, AED, THB, NPR, GBP, EUR, CAD, AUD and SGD. The server requests pairs for the four canonical native currencies, validates positive rates and dates, and caches successful results for five minutes with concurrent request deduplication. Rates older than seven days, missing pairs and service failures produce an explicit native-price fallback. There is no fixed or model-generated exchange rate.

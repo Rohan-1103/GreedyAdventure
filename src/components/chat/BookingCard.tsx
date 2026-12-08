@@ -1,5 +1,6 @@
 'use client';
 import {InternationalPhoneInput} from './InternationalPhoneInput';
+import {BookingThankYou} from './BookingThankYou';
 import { useEffect,useState,useRef } from 'react';
 import type { Catalog } from '@/lib/catalog-reader';
 import { todayInIndia } from '@/lib/booking-date';
@@ -9,7 +10,7 @@ export function BookingCard({packageId,initialPackage,onResolve,confirmationKey}
  const [item,setItem]=useState(initialPackage);const [error,setError]=useState('');const [pending,setPending]=useState(false);const [receipt,setReceipt]=useState<BookingReceipt>();const [cancelled,setCancelled]=useState(false);const key=useRef<string>(confirmationKey);const busy=useRef(false);
  useEffect(()=>{let active=true;key.current??=crypto.randomUUID();fetch('/api/confirmations?key='+encodeURIComponent(key.current),{cache:'no-store'}).then(async r=>{if(!r.ok)throw Error('Could not check saved confirmation. Retry before confirming.');return r.json();}).then(result=>{if(active){if(result.booking)setReceipt(result.booking);setReconciled(true);setError('');}}).catch(e=>{if(active)setError(e.message);});return()=>{active=false;};},[check]);
  useEffect(()=>{if(initialPackage)return;let active=true;fetch('/api/packages/'+encodeURIComponent(packageId)).then(async r=>{if(!r.ok)throw Error('Package details are unavailable.');return r.json();}).then(p=>{if(active)setItem(p);}).catch(e=>{if(active)setError(e.message);});return()=>{active=false;};},[packageId,initialPackage]);
- if(receipt)return <section className="submission-card" role="status"><h3>Booking request confirmed</h3><p>Reference: {receipt.id}</p><p>{receipt.packageTitle} · {receipt.destination}</p><p>{receipt.jumpDate} · {receipt.jumpersCount} jumper(s) · {receipt.priceDisplay} per person</p><p>Your request is saved. Final availability and operator acceptance still need confirmation. No payment has been taken.</p></section>;
+ if(receipt)return <BookingThankYou receipt={receipt}/>;
  if(cancelled)return <p>Booking card cancelled. Nothing was saved.</p>;
  return <form className="submission-card" onSubmit={async e=>{e.preventDefault();if(busy.current||!item)return;busy.current=true;setPending(true);setError('');const form=new FormData(e.currentTarget);key.current??=crypto.randomUUID();try{const r=await fetch('/api/bookings',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({packageId:item.id,jumpDate:form.get('jumpDate'),jumpersCount:Number(form.get('jumpersCount')),customerName:form.get('customerName'),customerPhone:form.get('customerPhone'),idempotencyKey:key.current,confirmed:true})});const result=await r.json();if(!r.ok)throw Error(result.error||'Could not save booking.');setReceipt(result);await onResolve?.(result);}catch(e){setError(e instanceof Error?e.message:'Could not save booking.');}finally{busy.current=false;setPending(false);}}}>
  <h3>Review your booking</h3>{item?<><p>{item.title} · {item.destinationId}</p><strong>{item.priceDisplay} {item.currency} per person</strong><ul>{item.inclusions.map(i=><li key={i}>{i}</li>)}</ul></>:<p>Loading package…</p>}

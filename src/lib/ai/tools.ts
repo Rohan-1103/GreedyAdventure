@@ -15,7 +15,7 @@ export function createTools(catalog: Catalog) {
       return {media:[...images,...videos].slice(0,8),note:'Only verified assets are shown. If none match, no verified media is available for that selection.'};
     }}),
     openBookingCard:tool({description:'Open the booking review card for an exact verified package ID. The visitor selects date and explicitly confirms; this tool never writes bookings.',inputSchema:z.object({packageId:z.string().min(1).max(200)})}),
-    offerHumanContact:tool({description:'Offer a human for unknown or unverified information. Never saves a lead.',inputSchema:z.object({reason:z.string().max(500)}),execute:async({reason})=>({question:reason,url:catalog.contact.url,note:'Submit the contact form to request a callback. Displaying it saves nothing.'})}),
+    offerHumanContact:tool({description:'Open a reviewable contact form. Never saves a lead.',inputSchema:z.object({reason:z.string().optional()}),execute:async({reason})=>({question:reason?.trim().slice(0,500)||'Please help with my question.',url:catalog.contact.url,note:'Submit the contact form to request a callback. Displaying it saves nothing.'})}),
   };
 }
 

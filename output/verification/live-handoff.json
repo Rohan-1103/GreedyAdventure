@@ -1,0 +1,25 @@
+{
+  "verifiedAt": "2026-12-08T17:21:12.077Z",
+  "base": "http://127.0.0.1:3000",
+  "checks": [
+    {
+      "question": "AED→USD conversion",
+      "passed": true,
+      "cache": "BYPASS"
+    },
+    {
+      "question": "Quoted failed conversion + yes",
+      "passed": true,
+      "cache": "BYPASS"
+    },
+    {
+      "question": "Consent after contact card",
+      "passed": true,
+      "cache": "BYPASS"
+    }
+  ],
+  "realRates": true,
+  "modelCalls": 0,
+  "customerSubmissions": 0,
+  "restoredMessages": true
+}

@@ -1,3 +1,4 @@
+import {BookingThankYou} from './BookingThankYou';
 import { BookingCard, type BookingReceipt } from './BookingCard';
 import { HumanContactCard } from './HumanContactCard';
 import { useResponseScroll } from './useResponseScroll';
@@ -14,7 +15,8 @@ export function MessageList({messages,onPrompt,pending=false,error,onToolResult}
    if(p.type==='text')return m.role==='user'?<p className="chat-text" key={i}>{p.text}</p>:<AssistantMarkdown key={i} text={p.text}/>;
    if(!isToolUIPart(p))return null;
    if(p.type==='tool-openBookingCard'&&p.state==='input-available'){const input=p.input as {packageId:string};return <BookingCard key={p.toolCallId} packageId={input.packageId} confirmationKey={"tool:"+p.toolCallId} onResolve={output=>onToolResult(m.id,p.toolCallId,output)}/>;}
-   if(p.type==='tool-openBookingCard'&&p.state==='output-available'){const r=p.output as BookingReceipt;return r.status==='confirmed'?<section key={i} className="submission-card" role="status"><h3>Booking request confirmed</h3><p>Reference: {r.id}</p><p>{r.packageTitle} · {r.destination}</p><p>{r.jumpDate} · {r.jumpersCount} jumper(s) · {r.priceDisplay} per person</p><p>Final availability and operator acceptance still need confirmation. No payment taken.</p></section>:<p key={i}>Booking cancelled. Nothing was saved.</p>;}
+   if(p.type==='tool-openBookingCard'&&p.state==='output-available'){const r=p.output as BookingReceipt;return r.status==='confirmed'?<BookingThankYou key={i} receipt={r}/>:<p key={i}>Booking cancelled. Nothing was saved.</p>;}
+   if(p.state==='output-error'&&p.type==='tool-offerHumanContact'){const reason=(p.input as {reason?:unknown}|undefined)?.reason;return <HumanContactCard key={p.toolCallId} confirmationKey={'callback:'+p.toolCallId} question={typeof reason==='string'?reason.slice(0,500):'Please help with my question.'}/>;}
    if(p.state==='output-error')return <p key={i}>Could not load this card. Please retry.</p>;
    if(p.state!=='output-available')return <p key={i} role="status">Loading verified information…</p>;
    const output=p.output as {prices?:PriceRow[];packages?:PackageView[];media?:MediaView[];url?:string;note?:string;question?:string};

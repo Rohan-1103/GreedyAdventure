@@ -23,7 +23,7 @@ async function main(){
  const tandem=priceRequest('All tandem prices',catalog)!;assert.ok(tandem.experienceIds!.length>1);assert.ok(tandem.experienceIds!.every(id=>id.includes('tandem')));
  assert.deepEqual(priceRequest('Prices in Indian rupees',catalog),{destinationIds:[]});
  assert.equal(currencyFromText('Can you show prices in INR'),'INR');assert.equal(currencyFromText('Prices in Indian rupees'),'INR');assert.equal(currencyFromText('Prices please'),null);assert.equal(currencyFromText('INR or USD'),null);
- assert.equal(internationalPhone('99999 99999','IN'),'+919999999999');assert.equal(internationalPhone('+44 20 7946 0018','IN'),'+442079460018');assert.equal(internationalPhone('123','IN'),null);
+ assert.equal(internationalPhone('99999 99999','IN'),'+919999999999');assert.equal(internationalPhone('+44 7400 123456','GB'),'+447400123456');assert.equal(internationalPhone('123','IN'),null);
  assert.equal(priceRequest('Book this package',catalog),null);
  const selected=await tools.showPrices.execute!({destinationIds:['pattaya']},options);assert.ok(selected&&'prices' in selected);assert.equal(selected.prices.length,catalog.packages.filter(p=>p.destinationId==='pattaya').length);
  const date='2026-12-07';const now=Date.parse(date+'T12:00:00Z');

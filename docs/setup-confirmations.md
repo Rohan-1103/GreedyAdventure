@@ -26,6 +26,14 @@ The card is titled **Contact Greedy Adventures**, uses smaller question text, an
 
 Both booking and callback forms use an international phone field with a searchable-by-typing native country selector, calling codes, international-number paste recognition and a normalized number preview. Pick the country code and enter the national number, or paste a full number beginning with `+`. Invalid numbers are blocked in the browser and rejected by the server; valid values are stored in E.164 format. Number parsing uses [libphonenumber-js](https://github.com/catamphetamine/libphonenumber-js). No SMS or call is sent by entering or submitting a number. Run `npm install` after pulling this update; no new environment variables or database migration are required.
 
+Phone validation now uses full mobile-number patterns and the selected country's mobile lengths, rather than the general lengths that include service numbers. Letters/extensions and oversized input are rejected before entering the field. Short numbers, invalid prefixes and country mismatches block submission; switching country revalidates the number. India requires 10 national mobile digits and the UAE 9, with valid national dialing prefixes handled by the library. Server validation independently rejects malformed numbers and alphabetic text, including a valid-looking phone embedded in a sentence.
+
+All booking success paths share `BookingThankYou`: after confirmation, a completed tool output, and reload reconciliation. The receipt leads with **Thank you for choosing Greedy Adventures!**, retains the reference and request details, and offers the official contact link. A small note identifies the request as local to this app and pending operator acceptance. It does not promise an actual team callback because no delivery integration exists.
+
+A direct contact request, or a clear **Yes** after a contact offer, opens the reviewable contact card through a server response instead of requiring another model-generated tool call. It still requires **Request Callback** before any lead is stored. Older failed contact-tool parts can render the same safe form on restoration. No customer contact details enter model context. These server responses persist their own transcript and zero-provider-usage telemetry; they bypass the public answer cache.
+
+Additional regressions: `npx tsx scripts/verify-chat-fixes.ts` and, with the app running, `node scripts/verify-chat-fixes.mjs`. These are included in `npm run verify:release`. `node scripts/verify-live-handoff.mjs` checks real reference rates and the reported conversion/contact sequence; it creates chat/usage records, but no booking or callback. Set `TEST_BASE_URL` to target a deployed app.
+
 ## Checks
 
 Start `npm run dev` in a separate terminal, then run:

@@ -2,8 +2,8 @@ import {spawnSync} from 'node:child_process';
 import {mkdirSync,writeFileSync} from 'node:fs';
 const checks=[
  ['Catalog',['scripts/verify-catalog.mjs']],
- ...['cache','prices','context-budget','provider-error','chat-origin','ai-tools','database','submissions','persistence','usage'].map(name=>[name,['--import','tsx',`scripts/verify-${name}.ts`]]),
- ...['chat','chat-prices','chat-reading','ai-ui','confirmation-ui','restoration'].map(name=>[name,[`scripts/verify-${name}.mjs`]]),
+ ...['cache','prices','chat-fixes','context-budget','provider-error','chat-origin','ai-tools','database','submissions','persistence','usage'].map(name=>[name,['--import','tsx',`scripts/verify-${name}.ts`]]),
+ ...['chat','chat-prices','chat-fixes','chat-reading','ai-ui','confirmation-ui','restoration'].map(name=>[name,[`scripts/verify-${name}.mjs`]]),
  ['TypeScript',['node_modules/typescript/bin/tsc','--noEmit']],
  ['Lint',['node_modules/eslint/bin/eslint.js','.']],
  ['Production build',['node_modules/next/dist/bin/next','build']],
