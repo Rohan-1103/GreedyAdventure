@@ -6,19 +6,20 @@ import { MessageList } from './MessageList';
 import './chat.css';
 import { useChat } from '@ai-sdk/react';
 import {CurrencyProvider,CurrencyQuestion,useCurrency} from './CurrencyPreference';
+import {currencyFromText} from '@/lib/currency';
 
 export function ChatWidget() {
  return <CurrencyProvider><ChatPanel/></CurrencyProvider>;
 }
 function ChatPanel() {
-  const {ready,preference}=useCurrency();
+  const {ready,preference,choose}=useCurrency();
   const {messages,sendMessage,status,error,regenerate,stop,addToolOutput,setMessages}=useChat();
   const [sessionId,setSessionId]=useState('');
   const [restoring,setRestoring]=useState(true);
   const [restoreError,setRestoreError]=useState('');
   useEffect(()=>{let active=true;async function restore(){try{let id='current';try{id=localStorage.getItem('ga_session_id')||'current';}catch{}let r=await fetch('/api/sessions/'+encodeURIComponent(id),{cache:'no-store'});if(r.status===404)r=await fetch('/api/sessions/current',{cache:'no-store'});if(!r.ok)throw Error('Could not restore your conversation. Reload to retry.');const result=await r.json();if(active){setMessages(result.messages);setSessionId(result.id);try{localStorage.setItem('ga_session_id',result.id);}catch{}setRestoring(false);}}catch(e){if(active)setRestoreError(e instanceof Error?e.message:'Restoration failed.');}}void restore();return()=>{active=false;};},[setMessages]);
   const pending=status==='submitted'||status==='streaming';
-  const send=()=>{const text=draft.trim();if(text&&!pending&&!restoring&&ready&&preference){setDraft('');void sendMessage({text});}};
+  const send=()=>{const text=draft.trim();if(text&&!pending&&!restoring&&ready&&preference){const currency=currencyFromText(text);if(currency&&currency!==preference.currency)choose({...preference,currency});setDraft('');void sendMessage({text});}};
   const [open,setOpen]=useState(false);
   const [draft,setDraft]=useState('');
   const launcher=useRef<HTMLButtonElement>(null);

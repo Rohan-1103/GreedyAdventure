@@ -34,6 +34,7 @@
     "ai": "^6.0.343",
     "dotenv": "^18.0.10",
     "drizzle-orm": "^0.45.4",
+    "libphonenumber-js": "^1.13.18",
     "next": "latest",
     "react": "latest",
     "react-dom": "latest",

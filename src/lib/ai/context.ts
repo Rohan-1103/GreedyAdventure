@@ -19,6 +19,6 @@ export function compactSystem(catalog:Catalog, question:string):string {
   // FAQ selection supplies verified information without shipping policies, media and all variants.
   const words=question.toLowerCase().split(/\W+/).filter(w=>w.length>3);
   const relevant=catalog.faqs.map(f=>({f,score:words.filter(w=>f.question.toLowerCase().includes(w)).length})).filter(x=>x.score>0).sort((a,b)=>b.score-a.score);
-  let facts='';for(const {f} of relevant){const entry=`\n${f.experienceId}: ${f.question} ${f.answer}`;if(bytes(facts+entry)>1100)continue;facts+=entry;if(bytes(facts)>800)break;}
-  return `${SYSTEM_PROMPT}\nDestination IDs: ${destinations}. Use showPrices for prices/costs; omit filters unless specific destinations are requested. Use showPackages for detailed cards.\nVerified relevant FAQs (only valid for their named experience):${facts||' none matched; offer a human for unknown facts.'}`;
+  let facts='';for(const {f} of relevant){const entry=`\n${f.experienceId}: ${f.question} ${f.answer}`;if(bytes(facts+entry)>900)continue;facts+=entry;if(bytes(facts)>700)break;}
+  return `${SYSTEM_PROMPT}\nDestination IDs: ${destinations}. Experiences: ${catalog.experiences.map(e=>`${e.id}: ${e.title}`).join('; ')}.\nVerified relevant FAQs (only valid for their named experience):${facts||' none matched; offer a human for unknown facts.'}`;
 }

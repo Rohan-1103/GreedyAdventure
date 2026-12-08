@@ -22,6 +22,10 @@ Do not send your phone number as chat text: use the card fields. No contact deta
 
 Ask an unverified policy or medical-clearance question. The assistant must state its limitation and offer a human. The tool displays `HumanContactCard` with the unanswered question; displaying the form saves nothing. Edit/review the question, enter your name/phone and click **Request Callback** to write one pending lead. Duplicate requests with the same key return the saved reference. Errors preserve the form and never show success. The website contact link is user-initiated navigation; no WhatsApp/API message is sent automatically, and no direct phone number is invented.
 
+The card is titled **Contact Greedy Adventures**, uses smaller question text, and displays **Thank you for reaching out!** after a successful save. **Does the request reach the official Greedy Adventures website/team? No.** It is stored only in this app's Neon `callback_requests` table. No external delivery integration is configured. The receipt includes a direct official-site contact link and does not promise a team response. An actual notification workflow would require an authorized recipient or operator API, delivery credentials and delivery-failure handling; saving a database row is not proof of delivery.
+
+Both booking and callback forms use an international phone field with a searchable-by-typing native country selector, calling codes, international-number paste recognition and a normalized number preview. Pick the country code and enter the national number, or paste a full number beginning with `+`. Invalid numbers are blocked in the browser and rejected by the server; valid values are stored in E.164 format. Number parsing uses [libphonenumber-js](https://github.com/catamphetamine/libphonenumber-js). No SMS or call is sent by entering or submitting a number. Run `npm install` after pulling this update; no new environment variables or database migration are required.
+
 ## Checks
 
 Start `npm run dev` in a separate terminal, then run:

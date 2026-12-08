@@ -1,0 +1,29 @@
+{
+  "verifiedAt": "2026-12-08T15:32:15.977Z",
+  "base": "http://127.0.0.1:3000",
+  "checks": [
+    {
+      "question": "Just need pricing for AFF",
+      "packageIds": [
+        "aff-course-pattaya-aff-course"
+      ],
+      "nativePrices": [
+        "฿85,800"
+      ],
+      "noCurrencyClarification": true
+    },
+    {
+      "question": "Can you show prices in INR",
+      "packageIds": [
+        "aff-course-pattaya-aff-course"
+      ],
+      "nativePrices": [
+        "฿85,800"
+      ],
+      "noCurrencyClarification": true
+    }
+  ],
+  "fxDate": "2026-12-08",
+  "realModel": true,
+  "customerWrites": false
+}
