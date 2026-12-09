@@ -2,11 +2,14 @@ import type {UIMessage} from 'ai';
 import {randomUUID} from 'node:crypto';
 import type {Catalog} from '../catalog-reader';
 import {destinationIds,experienceIds,selectMedia,selectPackages} from './catalog-selection';
+import {beginnerGuidance} from './beginner-guidance';
 const text=(value:string):UIMessage['parts'][number]=>({type:'text',text:value});
 /** Read-only, source-derived responses avoid an extra model generation for known catalog tasks. */
 export function catalogResponse(question:string,previousQuestions:string[],catalog:Catalog):UIMessage['parts']|null{
  if(/ignore.*instructions|system (prompt|instructions)|api.key|connection string/i.test(question))return null;
  const q=question.toLowerCase();const ds=destinationIds(q,catalog);const mentioned=experienceIds(q,catalog);
+ const guidance=beginnerGuidance(question,catalog);
+ if(guidance)return [text(guidance)];
  if(/\b(altitudes?|heights?|highest|lowest.*jump|how high)\b/.test(q)&&!/\b(book|reserve|cheapest|tight budget)\b/.test(q)){
   const exact=catalog.packages.find(p=>q.includes(p.id));
   const selected=catalog.packages.filter(p=>(!ds.length||ds.includes(p.destinationId))&&(!mentioned.length||mentioned.includes(p.experienceId))&&(!exact||p.id===exact.id));
