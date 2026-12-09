@@ -8,3 +8,11 @@ tmp/
 playwright-report/
 test-results/
 .vercel/
+
+# Local walkthrough pages and evaluation reports
+/planning.html
+/architecture.html
+/user-flow.html
+/checklist.html
+/eval-report.html
+/eval-report-v2.html
