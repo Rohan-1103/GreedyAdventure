@@ -649,3 +649,11 @@ Updated these into [prompts.md](ai-log/prompts.md) follwoing the structure of it
 
 ### Prompt 53
 Now also add all the raw prompts that i gave you in this chat, continue in the same [prompts.md](ai-log/prompts.md) from Prompt 16 onwards
+
+
+---
+
+### Prompt 54
+Add such hamburger icon when screen sizze is mobile. Keep contact us only instead of sign in as not setup in the take home project and deploy.
+
+Add the above prompt in the [prompts.md](ai-log/prompts.md) which this prompt addition incrustion
