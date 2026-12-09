@@ -90,13 +90,14 @@
       "alt": "A solo student skydiver in freefall above the Pattaya coastline",
       "highlights": [
         "25 Jumps",
-        "USPA A License"
+        "USPA A License",
+        "13,000 ft"
       ],
       "sourceUrl": "https://greedyadventures.com/destinations/pattaya/a-license-course-pattaya",
       "verifiedAt": "2026-12-07",
       "detailMetadata": "Pattaya , Thailand 16 days Moderate",
       "originalImageUrl": "https://v2studio.greedyadventures.com/api/public/media/f69dea6e-c0f4-4201-b63f-7c5e9cd6809d",
-      "altitudeFt": null,
+      "altitudeFt": 13000,
       "freefallSeconds": null
     },
     {
@@ -110,13 +111,14 @@
       "alt": "A student skydiver in freefall with two instructors above the Pattaya coastline",
       "highlights": [
         "7 Jumps",
-        "Equipment Included"
+        "Equipment Included",
+        "13,000 ft"
       ],
       "sourceUrl": "https://greedyadventures.com/destinations/pattaya/aff-course-pattaya",
       "verifiedAt": "2026-12-07",
       "detailMetadata": "Pattaya , Thailand 8 days Easy",
       "originalImageUrl": "https://v2studio.greedyadventures.com/api/public/media/d28150b3-a99f-48ba-986d-5d1def03691e",
-      "altitudeFt": null,
+      "altitudeFt": 13000,
       "freefallSeconds": null
     },
     {
@@ -290,7 +292,7 @@
       ],
       "description": "Full A License course option for students working toward licensed solo skydiving.",
       "imageUrl": "https://v2studio.greedyadventures.com/api/public/media/f69dea6e-c0f4-4201-b63f-7c5e9cd6809d",
-      "altitudeFt": null,
+      "altitudeFt": 13000,
       "freefallSeconds": null,
       "sourceUrl": "https://greedyadventures.com/destinations/pattaya/a-license-course-pattaya",
       "verifiedAt": "2026-12-07"
@@ -313,7 +315,7 @@
       ],
       "description": "Accelerated freefall course option for beginner student skydivers.",
       "imageUrl": "https://v2studio.greedyadventures.com/api/public/media/d28150b3-a99f-48ba-986d-5d1def03691e",
-      "altitudeFt": null,
+      "altitudeFt": 13000,
       "freefallSeconds": null,
       "sourceUrl": "https://greedyadventures.com/destinations/pattaya/aff-course-pattaya",
       "verifiedAt": "2026-12-07"

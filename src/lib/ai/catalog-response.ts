@@ -7,6 +7,14 @@ const text=(value:string):UIMessage['parts'][number]=>({type:'text',text:value})
 export function catalogResponse(question:string,previousQuestions:string[],catalog:Catalog):UIMessage['parts']|null{
  if(/ignore.*instructions|system (prompt|instructions)|api.key|connection string/i.test(question))return null;
  const q=question.toLowerCase();const ds=destinationIds(q,catalog);const mentioned=experienceIds(q,catalog);
+ if(/\b(altitudes?|heights?|highest|lowest.*jump|how high)\b/.test(q)&&!/\b(book|reserve|cheapest|tight budget)\b/.test(q)){
+  const exact=catalog.packages.find(p=>q.includes(p.id));
+  const selected=catalog.packages.filter(p=>(!ds.length||ds.includes(p.destinationId))&&(!mentioned.length||mentioned.includes(p.experienceId))&&(!exact||p.id===exact.id));
+  const ascending=/ascending|low to high|lowest first|shortest/.test(q)||/lowest/.test(q)&&!/highest/.test(q);
+  const sorted=selected.toSorted((a,b)=>a.altitudeFt===null?b.altitudeFt===null?0:1:b.altitudeFt===null?-1:ascending?a.altitudeFt-b.altitudeFt:b.altitudeFt-a.altitudeFt);
+  const rows=sorted.map(p=>{const e=catalog.experiences.find(e=>e.id===p.experienceId);return `| ${e?.title??p.experienceId} · ${p.title} | ${p.altitudeFt===null?'Not verified':`${p.destinationId==='mount-abu'?'About ':''}${p.altitudeFt.toLocaleString('en')} ft${p.destinationId==='nepal'?' (as advertised)':''}`} | [Source](${p.sourceUrl}) |`;});
+  return [text(`Verified package altitudes${/sort|rank|highest|lowest|ascending|descending/.test(q)?` (${ascending?'lowest to highest':'highest to lowest'}; unknowns last)`:''}:\n\n| Package | Jump altitude | Reference |\n| --- | --- | --- |\n${rows.join('\n')}\n\n${selected.length?'Only verified numeric altitudes are ranked. Missing values are not zero and are not inferred from another destination.':'No verified packages match that selection.'}`)];
+ }
  if(/\b(photos?|pictures?|videos?|media)\b/.test(q)&&!/\b(book|reserve|include|inclusions)\b/.test(q)){
   const explicit=catalog.packages.find(p=>q.includes(p.id));const photos=/\bphotos?|pictures?\b/.test(q),videos=/\bvideos?\b/.test(q);const type=videos&&!photos?'video':photos&&!videos?'image':'all';
   const input={destinationIds:ds,...(explicit?{packageId:explicit.id}:mentioned.length===1?{experienceId:mentioned[0]}:{}),type} as const;
